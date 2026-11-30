@@ -1,6 +1,160 @@
 {
-  "updatedAt": "2026-11-23T17:05:15Z",
+  "updatedAt": "2026-11-30T17:06:31Z",
   "articles": [
+    {
+      "id": "pc-week-2026-11-30-wwe",
+      "date": "2026-11-30",
+      "kind": "TV review",
+      "title": "WWE: Penta stays after the committee adjourns",
+      "dek": "Team Mexico’s sole survivor outlasted three former world champions.",
+      "paragraphs": [
+        "Survivor Series on November 28 left Penta alone against Cody Rhodes, CM Punk and Seth Rollins. Team Mexico still won. Baron Corbin’s attack helped Penta eliminate Rhodes with the Penta Driver; Penta then rolled up Punk and finished Rollins with the Mexican Destroyer.",
+        "My take: elimination wrestling earns its drama by removing the safety net one partner at a time. The USA trio’s disagreements gave the comeback a believable opening, while Corbin’s intervention kept it from becoming an entirely spotless miracle. Penta supplied the final two eliminations himself, which is where the evening found its headline.",
+        "Three famous names remained on the other side. Penta stayed until the committee ran out of members."
+      ],
+      "sources": [
+        {
+          "title": "WWE Survivor Series official results — November 28, 2026",
+          "url": "https://www.wwe.com/shows/survivor-series-wargames/2026"
+        },
+        {
+          "title": "Fightful: Penta wins as Team Mexico’s sole survivor",
+          "url": "https://www.fightful.com/wrestling/penta-wins-for-team-mexico-as-sole-survivor-at-wwe-survivor-series/"
+        }
+      ],
+      "promotions": [
+        "WWE"
+      ]
+    },
+    {
+      "id": "pc-week-2026-11-30-aew",
+      "date": "2026-11-30",
+      "kind": "TV review",
+      "title": "AEW: The clock collects its share",
+      "dek": "Bandido and Konosuke Takeshita split the points on Thanksgiving Collision.",
+      "paragraphs": [
+        "Thanksgiving Collision aired November 26 with Bandido and Konosuke Takeshita wrestling to a twenty-minute draw in the Continental Classic. Bandido landed the 21 Plex as time expired, too late for a winning cover. Each received one point: Bandido moved to four, Takeshita to one.",
+        "My take: the clock is a useful opponent because it cannot be distracted by a manager. The closing sequence made a draw feel like a denied opportunity rather than an unfinished transaction. Takeshita entered as Daniel Garcia’s tournament replacement; the match immediately gave his campaign a distinct result without rewriting anybody else’s score.",
+        "They embraced afterward. The wrestlers could afford generosity. The timekeeper had already taken the larger share."
+      ],
+      "sources": [
+        {
+          "title": "AEW Thanksgiving Collision official results — November 26, 2026",
+          "url": "https://www.allelitewrestling.com/news/aew-collision-thanksgiving-results-november-26-2026"
+        },
+        {
+          "title": "Pro Wrestling Dot Net: November 26 Collision review, published November 27",
+          "url": "https://prowrestling.net/site/2026/11/27/aew-collision-results-11-26-murphys-review-of-konosuke-takeshita-vs-bandido-brody-king-vs-ricochet-and-tommaso-ciampa-vs-nick-wayne-in-continental-classic-matches/"
+        }
+      ],
+      "promotions": [
+        "AEW"
+      ]
+    },
+    {
+      "id": "pc-week-2026-11-30-nxt",
+      "date": "2026-11-30",
+      "kind": "TV review",
+      "title": "NXT: Dame repossesses the North American address",
+      "dek": "Izzi Dame took Zaria’s championship with a running knee.",
+      "paragraphs": [
+        "NXT on November 24 ended with Izzi Dame taking the Women’s North American Championship from Zaria. After their fight spilled outside, Dame returned Zaria to the ring and connected with a running knee for the pin. She became the title’s first two-time champion.",
+        "My take: returning to a championship should feel like a new argument, not simply finding an old key. Dame’s victory supplies that opportunity, while Zaria’s resistance kept the change from looking like routine paperwork. The division now has a former champion with a grievance and a returning champion who must make this reign distinct.",
+        "The address is familiar. The tenancy is new. Dame has the keys; keeping the place is the next assignment."
+      ],
+      "sources": [
+        {
+          "title": "WWE NXT official results — November 24, 2026",
+          "url": "https://www.wwe.com/shows/wwenxt/2026-11-24/results"
+        },
+        {
+          "title": "Fightful: Izzi Dame regains the NXT Women’s North American title",
+          "url": "https://www.fightful.com/wrestling/izzi-dame-def-zaria-to-become-two-time-nxt-womens-north-american-champion/"
+        }
+      ],
+      "promotions": [
+        "NXT"
+      ]
+    },
+    {
+      "id": "pc-week-2026-11-30-tna",
+      "date": "2026-11-30",
+      "kind": "TV review",
+      "title": "TNA: Thanksgiving comes with a date stamp",
+      "dek": "Impact opened the vault without moving the calendar.",
+      "paragraphs": [
+        "Impact’s November 26 Thanksgiving special opened the vault rather than staging a new night of matches. The broadcast included Matt Hardy beating AJ Francis with the Twist of Fate and Moose defeating Bear Bronson in a street fight. These were previously taped bouts, not November 26 live results.",
+        "My take: an archive episode works when the label stays attached to the leftovers. The matches can entertain without being recruited as evidence of fresh momentum. TNA also advertised Jason Hotch against Fabian Aichner and the returning Triple Threat Revolver for the following week, giving the present its own clearly marked shelf.",
+        "The turkey was seasonal. The footage had an earlier appointment. Good television should keep both dates on the container."
+      ],
+      "sources": [
+        {
+          "title": "TNA Thanksgiving special official report — November 26, 2026",
+          "url": "https://tnawrestling.com/news/tna-thursday-night-impact-on-amc-thanksgiving-special-results-november-26-2026"
+        },
+        {
+          "title": "Fightful: Thanksgiving special results and original taping dates",
+          "url": "https://www.fightful.com/wrestling-news/tna-impact-results-11-26-thanksgiving-special"
+        }
+      ],
+      "promotions": [
+        "TNA"
+      ]
+    },
+    {
+      "id": "pc-week-2026-11-30-aaa",
+      "date": "2026-11-30",
+      "kind": "TV review",
+      "title": "AAA: The reunion brings home the gold",
+      "dek": "Big Mami and Niño Hamburguesa became mixed-tag champions on the November 28 broadcast.",
+      "paragraphs": [
+        "AAA’s November 28 broadcast, taped November 14, reunited Big Mami and Niño Hamburguesa with championship gold. They defeated La Hiedra and Laredo Kid for the World Mixed Tag Team titles. Amid outside interference and accidental collisions, Mami slammed Hiedra and scored the deciding pin.",
+        "My take: a reunion needs something beyond the photograph, and a championship supplies an immediate job for the partnership. The crowded finish gave the celebration a messy route, but Mami’s final fall kept its ownership clear. Hamburguesa and Mami have a division to lead now, not merely a memory to revisit.",
+        "The old partnership has new luggage. This time the gold goes home with the people who ordered the reunion."
+      ],
+      "sources": [
+        {
+          "title": "AAA official championship highlights — November 28 broadcast",
+          "url": "https://prod-www.luchalibreaaa.com/videos/ni-o-hamburguesa-y-big-mami-son-nuevos-campeones-lucha-libre-aaa-highlights-28-de-nov-2026"
+        },
+        {
+          "title": "Pro Wrestling Dot Net: November 28 AAA review, published November 29",
+          "url": "https://prowrestling.net/site/2026/11/29/aaa-lucha-libre-worldwide-results-11-28-vetters-review-of-pagano-vs-murder-clown-laredo-kid-and-la-hiedra-vs-nino-hamburguesa-and-big-mami-for-the-aaa-mixed-tag-team-titles/"
+        }
+      ],
+      "promotions": [
+        "AAA"
+      ]
+    },
+    {
+      "id": "pc-week-2026-11-30-njpw",
+      "date": "2026-11-30",
+      "kind": "Reported feature",
+      "title": "NJPW: Five teams squeeze into first class",
+      "dek": "World Tag League’s A Block finished the week with a crowded lead.",
+      "paragraphs": [
+        "World Tag League’s November 29 stop in Hirosaki compressed A Block into a five-team tie on four points. Aaron Wolf and Boltin Oleg defeated Knockout Brothers; Callum Newman and Jake Lee beat Yota Tsuji and Jeff Cobb; SANADA and Yujiro Takahashi defeated Yuya Uemura and Yuji Nagata.",
+        "My take: round-robin wrestling becomes interesting when yesterday’s comfortable lead needs five forwarding addresses. Wolf and Oleg’s win over the tag champions mattered as tournament business, not a championship transfer. Meanwhile, Ren Narita and Shun Skywalker finished the week unbeaten in B Block with six points, providing the contrast to A Block’s traffic.",
+        "One block has a leader. The other needs a larger elevator."
+      ],
+      "sources": [
+        {
+          "title": "NJPW official World Tag League results — November 29, 2026",
+          "url": "https://www.njpw.co.jp/tournament/result/669687"
+        },
+        {
+          "title": "Fightful: World Tag League standings through November 29",
+          "url": "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive/"
+        },
+        {
+          "title": "Fightful: World Tag League night six results",
+          "url": "https://www.fightful.com/wrestling/njpw-world-tag-league-night-six-results-11-29/"
+        }
+      ],
+      "promotions": [
+        "NJPW"
+      ]
+    },
     {
       "id": "pc-week-2026-11-23-wwe",
       "date": "2026-11-23",
