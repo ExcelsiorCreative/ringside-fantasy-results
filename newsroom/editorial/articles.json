@@ -1,6 +1,164 @@
 {
-  "updatedAt": "2026-11-30T17:06:31Z",
+  "updatedAt": "2026-12-07T17:03:45Z",
   "articles": [
+    {
+      "id": "pc-week-2026-12-07-wwe",
+      "date": "2026-12-07",
+      "kind": "TV review",
+      "title": "WWE: Green gets a receipt before the rematch",
+      "dek": "Chelsea Green pinned Tiffany Stratton in tag competition ahead of Wrestlepalooza.",
+      "paragraphs": [
+        "SmackDown on December 4 gave Chelsea Green a useful receipt for her argument with Tiffany Stratton. Teaming with Paige against Stratton and Blake Monroe, Green pinned the WWE Women’s Champion. Their championship match was announced for Wrestlepalooza on December 12 in Perth. Friday’s tag result did not change the title.",
+        "My take: beating the champion before the championship match is familiar advertising, but Green’s history with Stratton gives the sales pitch a personal address. Paige’s presence also lets the challenger stand inside an alliance instead of merely chasing the person who betrayed her.",
+        "The belt still belongs to Stratton. Green now has proof of purchase for the grievance. Perth can handle the exchange."
+      ],
+      "sources": [
+        {
+          "title": "WWE SmackDown official results — December 4, 2026",
+          "url": "https://www.wwe.com/shows/smackdown/2026-12-04"
+        },
+        {
+          "title": "Fightful: December 4 SmackDown results, published December 5",
+          "url": "https://www.fightful.com/wrestling-news/wwe-smackdown-results-12-4-cody-rhodes-to-appear"
+        }
+      ],
+      "promotions": [
+        "WWE"
+      ]
+    },
+    {
+      "id": "pc-week-2026-12-07-aew",
+      "date": "2026-12-07",
+      "kind": "Reported feature",
+      "title": "AEW: The ladder keeps its reservation",
+      "dek": "Ospreay relinquished the World Championship; Fletcher will face MJF for the vacancy.",
+      "paragraphs": [
+        "AEW’s December 2 Dynamite and Collision special changed the tenant without awarding the property. Will Ospreay announced he was not medically cleared and relinquished the World Championship. Kyle Fletcher then won a three-way eliminator against Místico and Mark Davis, earning the vacant-title ladder match against MJF at Worlds End.",
+        "My take: the essential distinction is that vacancy does not equal inheritance. MJF’s boasting could occupy the segment, but it could not award him the championship. Fletcher’s qualifying win preserved a competitive route into the revised match. The clearance explanation is the public account, not a medical diagnosis offered by this column.",
+        "The champion left the picture. The ladder kept its reservation. Nobody gets the keys without climbing."
+      ],
+      "sources": [
+        {
+          "title": "AEW official Dynamite/Collision results — December 2, 2026",
+          "url": "https://www.allelitewrestling.com/news/aew-dynamite-collision-results-december-2-2026"
+        },
+        {
+          "title": "Fightful: Ospreay vacates the AEW World Championship",
+          "url": "https://www.fightful.com/wrestling/will-ospreay-vacates-aew-world-title-due-to-injury/"
+        }
+      ],
+      "promotions": [
+        "AEW"
+      ]
+    },
+    {
+      "id": "pc-week-2026-12-07-nxt",
+      "date": "2026-12-07",
+      "kind": "TV review",
+      "title": "NXT: Fatu earns a destination through the wreckage",
+      "dek": "Zilla Fatu won the four-way to challenge Jackson Drake at TLC.",
+      "paragraphs": [
+        "NXT on December 1 put four applicants through an unusually physical interview. Zilla Fatu defeated Kam Hendrix, Tristan Angels and EK Prosper to earn a North American Championship match against Jackson Drake at TLC. Angels and Hendrix powerbombed Fatu through the announce table, but he returned and pinned Angels after Triple Z.",
+        "My take: the comeback gave the contender’s victory a simple shape. Fatu had an obstacle the audience could see, a return it could follow and a finish that identified the next challenger. Four-way matches become muddled when every interruption matters equally; this one gave the winner a clear route through the traffic.",
+        "The table lost its job. Fatu received a better appointment."
+      ],
+      "sources": [
+        {
+          "title": "WWE NXT official results — December 1, 2026",
+          "url": "https://www.wwe.com/shows/wwenxt/2026-12-01/results"
+        },
+        {
+          "title": "Fightful: December 1 NXT results",
+          "url": "https://www.fightful.com/wrestling/wwe-nxt-results-12-1-2026-grayson-waller-daga-zilla-fatu-saquon-shugars-more/"
+        }
+      ],
+      "promotions": [
+        "NXT"
+      ]
+    },
+    {
+      "id": "pc-week-2026-12-07-tna",
+      "date": "2026-12-07",
+      "kind": "TV review",
+      "title": "TNA: Swann finds the Revolver’s last word",
+      "dek": "A Phoenix Splash earned Rich Swann a World Championship opportunity.",
+      "paragraphs": [
+        "Impact’s December 3 broadcast ended its Triple Threat Revolver with Rich Swann pinning Zer0 after a Phoenix Splash. Mustafa Ali was the other wrestler in the final three. Swann earned a TNA World Championship opportunity against Leon Slater, and champion and challenger shook hands afterward. The episode was taped in November.",
+        "My take: a revolving field needs an unmistakable final sentence. Swann’s splash supplied one, turning a procession of entrants into a single championship direction. The handshake offered a different temperature from the surrounding grievances without pretending a title match needs instant hatred to matter.",
+        "The Revolver spent the evening changing its cast. Swann made the last entrance on the championship calendar. The match date remains unannounced."
+      ],
+      "sources": [
+        {
+          "title": "TNA official Impact results — December 3, 2026",
+          "url": "https://tnawrestling.com/news/tna-thursday-night-impact-on-amc-results-december-3-2026"
+        },
+        {
+          "title": "Wrestling Inc.: December 3 Impact results and taping dates",
+          "url": "https://www.wrestlinginc.com/2335524/tna-thursday-night-impact-december-3-2026-results/"
+        }
+      ],
+      "promotions": [
+        "TNA"
+      ]
+    },
+    {
+      "id": "pc-week-2026-12-07-aaa",
+      "date": "2026-12-07",
+      "kind": "TV review",
+      "title": "AAA: Americano wins, Roldán changes the guest list",
+      "dek": "The street-fight victory led directly to a lumberjack stipulation.",
+      "paragraphs": [
+        "AAA’s live December 5 show in Puebla ended with El Grande Americano and Pimpinela Escarlata winning a three-way street fight against Judgment Day and Los Perros del Mal. Americano pinned JD McDonagh after the Aztec Headbutt amid extensive interference. Dorian Roldán then made Americano’s Mega Championship defense against Dominik Mysterio a lumberjack match and barred the rest of Team Mexico.",
+        "My take: the authority figure answered a crowded ring by deciding who could enter the building. That is a practical way to turn the night’s disorder into the next match’s obstacle. It also gives the champion something more specific to overcome than another general threat.",
+        "Americano won the fight. Roldán confiscated the invitations."
+      ],
+      "sources": [
+        {
+          "title": "AAA official December 5 highlights and announcement",
+          "url": "https://prod-www.luchalibreaaa.com/videos/se-desata-el-caos-y-dorian-rold-n-sorprende-con-un-anuncio-aaa-5-de-diciembre-de-2026"
+        },
+        {
+          "title": "SoloWrestling: December 5 AAA results, published December 6",
+          "url": "https://solowrestling.com/us/new/151225-lucha-libre-aaa-on-fox-december-5-2026-coverage-and-results"
+        },
+        {
+          "title": "Fightful: December 5 AAA results",
+          "url": "https://www.fightful.com/wrestling/lucha-libre-aaa-results-12-5/"
+        }
+      ],
+      "promotions": [
+        "AAA"
+      ]
+    },
+    {
+      "id": "pc-week-2026-12-07-njpw",
+      "date": "2026-12-07",
+      "kind": "Reported feature",
+      "title": "NJPW: B Block needs a bigger podium",
+      "dek": "Five teams reached eight points before the final block night.",
+      "paragraphs": [
+        "World Tag League reached Iwakuni on December 6 and left B Block with five teams tied on eight points. Great-O-Khan and HENARE defeated Bishamon, removing Hirooki Goto and YOSHI-HASHI’s sole possession of first place. Dangerous Tekkers, War Dragons, and Ren Narita with Shun Skywalker also stood at four wins and two losses.",
+        "My take: a league becomes compelling when a victory changes more than the winners’ total. United Empire pulled the leaders back into the crowd, leaving several partnerships with something concrete to chase on the final block night. Eight points describe position, not qualification; the semifinal places still require resolution.",
+        "The podium has five applicants. New Japan should check its load-bearing capacity."
+      ],
+      "sources": [
+        {
+          "title": "NJPW official results index — December 6 Iwakuni event",
+          "url": "https://sp.njpw.jp/result"
+        },
+        {
+          "title": "F4W: World Tag League night 11 and updated standings",
+          "url": "https://www.f4wonline.com/news/new-japan/njpw-world-tag-league-night-11-results-updated-standings/"
+        },
+        {
+          "title": "Fightful: World Tag League standings through December 6",
+          "url": "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive/"
+        }
+      ],
+      "promotions": [
+        "NJPW"
+      ]
+    },
     {
       "id": "pc-week-2026-11-30-wwe",
       "date": "2026-11-30",
