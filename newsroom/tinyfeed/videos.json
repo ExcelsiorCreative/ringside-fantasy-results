@@ -1,77 +1,84 @@
 {
   "generator": "TheBigRoomXXL/tinyfeed v1.5.0",
-  "fetchedAt": "2026-12-08T08:39:11Z",
+  "fetchedAt": "2026-12-08T20:56:19Z",
   "failed": [],
   "items": [
+    {
+      "id": "V6QEYxDqDlE",
+      "title": "Top 10 Raw moments: WWE Top 10, Dec. 7, 2026",
+      "published": "2026-12-08T20:00:27+00:00",
+      "promotion": "WWE",
+      "views": 15257
+    },
+    {
+      "id": "50dfWjMz5oo",
+      "title": "Elayna Black vs. Pinky Montoya | TNA Xplosion December 4, 2026",
+      "published": "2026-12-08T17:00:13+00:00",
+      "promotion": "TNA",
+      "views": 6067
+    },
+    {
+      "id": "69zvYnxXqL4",
+      "title": "EXCLUSIVE: Hear from the 12/5 AEW Collision Continental Classic competitors! | All Elite Wrestling",
+      "published": "2026-12-08T16:00:34+00:00",
+      "promotion": "AEW",
+      "views": 10759
+    },
+    {
+      "id": "GmwROUREH1g",
+      "title": "FULL MATCH: Tatum Paxley vs. Izzi Dame: NXT Deadline 2025",
+      "published": "2026-12-08T15:00:28+00:00",
+      "promotion": "NXT",
+      "views": 23223
+    },
     {
       "id": "f9FOSTEha18",
       "title": "Royce Keys and The 946 DOMINATE 10-Man Tag Team Match | Raw Recap: WWE Now",
       "published": "2026-12-08T07:13:06+00:00",
       "promotion": "WWE",
-      "views": 3526
+      "views": 103764
     },
     {
       "id": "F-xeKFZxuro",
       "title": "Team Mexico and Je’Von Evans battle The 946: Raw highlights, Dec. 7, 2026",
       "published": "2026-12-08T04:21:07+00:00",
       "promotion": "WWE",
-      "views": 214936
+      "views": 594786
     },
     {
       "id": "gVBX2bQzR80",
       "title": "JD McDonagh helps Dominik Mysterio defeat LA Knight: Raw highlights, Dec. 7, 2026",
       "published": "2026-12-08T03:33:21+00:00",
       "promotion": "WWE",
-      "views": 146778
+      "views": 312889
     },
     {
       "id": "tnNmvdrqwVQ",
       "title": "Becky Lynch continues to play mind games with Roxanne Perez: Raw highlights, Dec. 7, 2026",
       "published": "2026-12-08T03:19:31+00:00",
       "promotion": "WWE",
-      "views": 172900
+      "views": 403535
     },
     {
       "id": "ZWB0FSYWqjU",
       "title": "Ethan Page targets Chad Gable’s broken nose in contract signing: Raw highlights, Dec. 7, 2026",
       "published": "2026-12-08T03:06:16+00:00",
       "promotion": "WWE",
-      "views": 158192
+      "views": 331133
     },
     {
       "id": "gFVlx-o7Vmw",
       "title": "【インタビュー】挑戦者 上村優也「プロレス全体 明るく照らしたい」 - IWGP GLOBALヘビー級選手権試合／2027.1.4 東京ドーム #njpw #njwk21",
       "published": "2026-12-08T03:00:33+00:00",
       "promotion": "NJPW",
-      "views": 9089
-    },
-    {
-      "id": "03AORoU3704",
-      "title": "Lyra Valkyria earns a sneaky victory against Sol Ruca: Raw highlights, Dec. 7, 2026",
-      "published": "2026-12-08T02:31:17+00:00",
-      "promotion": "WWE",
-      "views": 117215
-    },
-    {
-      "id": "bRyog3RwG4M",
-      "title": "The 946 confront Rey Mysterio and Team Mexico: Raw highlights, Dec. 7, 2026",
-      "published": "2026-12-08T02:10:16+00:00",
-      "promotion": "WWE",
-      "views": 322315
-    },
-    {
-      "id": "qJqEquMOu6c",
-      "title": "Stephanie Vaquer and Bayley take down The Judgment Day: Raw highlights, Dec. 7, 2026",
-      "published": "2026-12-08T02:02:04+00:00",
-      "promotion": "WWE",
-      "views": 186217
+      "views": 24559
     },
     {
       "id": "PPOcW20cgXw",
       "title": "TOP 10 Moments from TNA iMPACT! December 3, 2026",
       "published": "2026-12-07T21:00:19+00:00",
       "promotion": "TNA",
-      "views": 9863
+      "views": 13239
     },
     {
       "id": "rwPBnVUXQiA",
@@ -85,280 +92,259 @@
       "title": "Uhaa Nation vs. Mustafa Ali vs. Rich Swann (FULL MATCH) | TNA Slammiversary 2026",
       "published": "2026-12-07T15:00:12+00:00",
       "promotion": "TNA",
-      "views": 18210
+      "views": 26515
     },
     {
       "id": "3lIu0WbITOc",
       "title": "FULL EPISODE: Melo explains his attack on Trick; Perez vs. Vice | WWE NXT, Feb. 6, 2024",
       "published": "2026-12-07T13:00:19+00:00",
       "promotion": "NXT",
-      "views": 18115
+      "views": 21871
     },
     {
       "id": "W5KSVnWL3PA",
       "title": "【KUSHIDA持ち込み企画】NJPWレスリングジャーニー #7 米と雪の郷  新潟 魚沼編",
       "published": "2026-12-07T09:00:20+00:00",
       "promotion": "NJPW",
-      "views": 9907
+      "views": 11647
     },
     {
       "id": "Q4L_kH98Guk",
       "title": "Jeff Hardy vs. Bobby Roode vs. Austin Aries: TNA World Title (FULL MATCH) | TNA Genesis 2013",
       "published": "2026-12-07T00:05:15+00:00",
       "promotion": "TNA",
-      "views": 29724
+      "views": 41358
     },
     {
       "id": "FONPXVU0n3Q",
       "title": "AJ Styles and Christy Hemme vs. Awesome Kong and Scott Steiner | TNA iMPACT! December 4, 2008",
       "published": "2026-12-06T15:00:00+00:00",
       "promotion": "TNA",
-      "views": 11102
+      "views": 11453
     },
     {
       "id": "rGteOkR3x9c",
       "title": "FULL EPISODE: Perez vs. Paxley; Trick Melo Gang vs. LWO | WWE NXT, Jan. 30, 2024",
       "published": "2026-12-06T13:00:24+00:00",
       "promotion": "NXT",
-      "views": 35209
+      "views": 36910
     },
     {
       "id": "-Di9bFwunn4",
       "title": "Nick Wayne vs The Jet in Continental Classic Gold League Match | AEW Collision, 12/5/26",
       "published": "2026-12-06T03:50:06+00:00",
       "promotion": "AEW",
-      "views": 101987
+      "views": 104645
     },
     {
       "id": "Zhv_iY6Dl-s",
       "title": "did bro just get OUTMOGGED by the jet on collision? 😤😮‍💨",
       "published": "2026-12-06T03:45:01+00:00",
       "promotion": "AEW",
-      "views": 66727
+      "views": 68448
     },
     {
       "id": "CmISjZu8-SQ",
       "title": "Athena picks her moment for PAYBACK! | AEW Collision, 12/5/26",
       "published": "2026-12-06T03:40:33+00:00",
       "promotion": "AEW",
-      "views": 39227
+      "views": 40526
     },
     {
       "id": "lpFR3xzcI7k",
       "title": "What made Athena FURIOUS? | AEW Collision, 12/5/26",
       "published": "2026-12-06T03:35:07+00:00",
       "promotion": "AEW",
-      "views": 65641
+      "views": 68191
     },
     {
       "id": "8fcHC5Ga0S0",
       "title": "Jon Moxley calls for MAYHEM IN MEXICO at Winter is Coming! | AEW Collision, 12/5/26",
       "published": "2026-12-06T03:30:33+00:00",
       "promotion": "AEW",
-      "views": 487139
+      "views": 511584
     },
     {
       "id": "xLMlMqaVscs",
       "title": "Mercedes Moné vs AZM - AEW Women's World Championship | AEW Collision, 12/5/26",
       "published": "2026-12-06T03:25:17+00:00",
       "promotion": "AEW",
-      "views": 89201
+      "views": 94885
     },
     {
       "id": "wHcSM1LXgKA",
       "title": "Darby Allin & Steve Borden CRASH the Adam Copeland Retirement Celebration! | AEW Collision, 12/5/26",
       "published": "2026-12-06T03:20:27+00:00",
       "promotion": "AEW",
-      "views": 999706
+      "views": 1041522
     },
     {
       "id": "P8kVufRGj5I",
       "title": "Ricochet vs Bandido in Continental Classic Blue League Match | AEW Collision, 12/5/26",
       "published": "2026-12-06T03:15:37+00:00",
       "promotion": "AEW",
-      "views": 59625
+      "views": 61114
     },
     {
       "id": "U8r2h23f5Ag",
       "title": "Jon Moxley vs Mike Bailey in Continental Classic Gold League Match | AEW Collision, 12/5/26",
       "published": "2026-12-06T03:10:04+00:00",
       "promotion": "AEW",
-      "views": 58849
+      "views": 60585
     },
     {
       "id": "tqNxAaOc1xo",
       "title": "The Young Bucks & MCMG vs FTR & Kasper Brothers | AEW Collision, 12/2/26",
       "published": "2026-12-05T19:30:16+00:00",
       "promotion": "AEW",
-      "views": 31318
-    },
-    {
-      "id": "BFgJZT52LWg",
-      "title": "Athena gets in on the post-match action! | AEW Collision, 12/2/26",
-      "published": "2026-12-05T19:15:16+00:00",
-      "promotion": "AEW",
-      "views": 18455
-    },
-    {
-      "id": "alHIWIgrDIg",
-      "title": "Ilja Dragunov & The Dangerous New Level fight off The Don Callis Family | AEW Collision, 12/2/26",
-      "published": "2026-12-05T19:00:05+00:00",
-      "promotion": "AEW",
-      "views": 82884
+      "views": 31945
     },
     {
       "id": "70AHqBbLQpc",
       "title": "Are Apex UNSTOPPABLE in the Knockouts Division? | TNA iMPACT! December 3, 2026",
       "published": "2026-12-05T15:00:32+00:00",
       "promotion": "TNA",
-      "views": 49429
+      "views": 50655
     },
     {
       "id": "vfuIFuxUu_M",
       "title": "FULL MATCH: Leon Ruff vs. Damian Priest vs. Johnny Gargano: NXT TakeOver: WarGames 2020",
       "published": "2026-12-05T15:00:13+00:00",
       "promotion": "NXT",
-      "views": 68926
+      "views": 74849
     },
     {
       "id": "aSzgfkrGo2I",
       "title": "【NJPW Full Match】ケニー・オメガ vs 棚橋弘至／2019.1.4 東京・東京ドーム『WRESTLE KINGDOM 13 in 東京ドーム』",
       "published": "2026-12-05T12:00:10+00:00",
       "promotion": "NJPW",
-      "views": 98721
+      "views": 105663
     },
     {
       "id": "SNmLzYKbO4c",
       "title": "【インタビュー】ウィル・オスプレイ「俺には絶対に譲れない“掟”がある」ウィル・オスプレイvsカラム・ニューマン／2027.1.4 東京ドーム #njpw #njwk21",
       "published": "2026-12-05T03:00:21+00:00",
       "promotion": "NJPW",
-      "views": 73218
+      "views": 75531
     },
     {
       "id": "myGAUvyqjZo",
       "title": "Fabian Aichner SNAPS on Jason Hotch After International Title CLASSIC | TNA iMPACT! December 3, 2026",
       "published": "2026-12-04T18:00:26+00:00",
       "promotion": "TNA",
-      "views": 48411
+      "views": 49003
     },
     {
       "id": "hO_jJnYdmWc",
       "title": "The Elegance Brand EXPLODES in Shock Poster Reveal | TNA iMPACT! December 3, 2026",
       "published": "2026-12-04T15:00:20+00:00",
       "promotion": "TNA",
-      "views": 76607
+      "views": 79064
     },
     {
       "id": "f0ifGzQDoUs",
       "title": "FULL EPISODE: Breakker & Corbin in Dusty Classic Semifinals; Paxley targets Perez | WWE NXT",
       "published": "2026-12-04T15:00:18+00:00",
       "promotion": "NXT",
-      "views": 20807
+      "views": 21152
     },
     {
       "id": "obOCKk1MHPU",
       "title": "Triple Threat Revolver RETURNS to Crown World Title Contender | TNA iMPACT! December 3, 2026",
       "published": "2026-12-04T04:00:31+00:00",
       "promotion": "TNA",
-      "views": 63721
+      "views": 64306
     },
     {
       "id": "gSMt954Mdpg",
       "title": "Bobby Lashley vs. Drew Galloway: The COMPLETE Series",
       "published": "2026-12-03T18:08:37+00:00",
       "promotion": "TNA",
-      "views": 36534
+      "views": 37194
     },
     {
       "id": "ApNjnTUFQok",
       "title": "FULL MATCH: Sol Ruca, Lola Vice & Kendal Grey vs. Fatal Influence: NXT, Dec. 2, 2025",
       "published": "2026-12-03T15:00:31+00:00",
       "promotion": "NXT",
-      "views": 131785
+      "views": 135079
     },
     {
       "id": "hRuIr3ejiK0",
       "title": "【インタビュー】挑戦者 ケニー・オメガ「新日本プロレスを救いたい」IWGPヘビー級選手権試合／2027.1.4 東京ドーム #njpw #njwk21",
       "published": "2026-12-03T09:00:07+00:00",
       "promotion": "NJPW",
-      "views": 101992
+      "views": 103329
     },
     {
       "id": "H3V2LweLFFQ",
       "title": "【新日本プロレス】ナッツRV presents 上村優也＆タイチの出張お悩み相談室〜福岡大学編〜！HEAT STORMが母校に凱旋！キャンピングカーの中で学生のお悩みをスッキリ解決！後編！",
       "published": "2026-12-03T08:00:21+00:00",
       "promotion": "NJPW",
-      "views": 16014
+      "views": 16302
     },
     {
       "id": "MXaS1Xoq6lQ",
       "title": "【NJPW Full Match】追悼 JONAH - 大岩陵平＆ハートリー・ジャクソン＆藤田晃生 vs ランス・アーチャー＆アレックス・ゼイン＆小畑詩音",
       "published": "2026-12-03T03:00:09+00:00",
       "promotion": "NJPW",
-      "views": 81662
+      "views": 83449
     },
     {
       "id": "ULHnoXdyfhQ",
       "title": "FULL EPISODE: Women’s No. 1 Contender’s Battle Royal; Dusty Classic continues | WWE NXT",
       "published": "2026-12-02T13:00:20+00:00",
       "promotion": "NXT",
-      "views": 54513
+      "views": 55051
     },
     {
       "id": "d8oqpDKx7ew",
       "title": "TNA Genesis 2012 (FULL EVENT) | Hardy vs. Roode, Angle vs. Storm, Bully vs. Abyss",
       "published": "2026-12-01T22:03:06+00:00",
       "promotion": "TNA",
-      "views": 137120
-    },
-    {
-      "id": "ZWQhvcKSyU4",
-      "title": "Ricky Sosa vs. Brian Myers | TNA Xplosion November 27, 2026",
-      "published": "2026-12-01T17:08:47+00:00",
-      "promotion": "TNA",
-      "views": 16146
+      "views": 141429
     },
     {
       "id": "WISaaCftOMw",
       "title": "【NJPW Full Match】成田蓮＆シュン・スカイウォーカー vs ドン・ファレ＆チェーズ・オーエンズ／ナッツRV Presents WORLD TAG LEAGUE 2026",
       "published": "2026-11-30T09:00:29+00:00",
       "promotion": "NJPW",
-      "views": 100117
+      "views": 101132
     },
     {
       "id": "UBZQ7RrgT_c",
       "title": "【NJPW Full Match】鷹木信悟＆ドリラ・モロニー vs ザック・セイバーJr.＆タイチ／ナッツRV Presents WORLD TAG LEAGUE 2026",
       "published": "2026-11-30T09:00:26+00:00",
       "promotion": "NJPW",
-      "views": 86886
+      "views": 87894
     },
     {
       "id": "JZAeS9Ojuv4",
       "title": "【2027.1.4 東京ドーム】ドームも、オマエも、俺が照らす。 挑戦者 上村優也 vs 王者 ゲイブ・キッド IWGP GLOBALヘビー級選手権試合【チケット発売中】",
       "published": "2026-11-29T03:00:04+00:00",
       "promotion": "NJPW",
-      "views": 29247
+      "views": 29427
     },
     {
       "id": "9pVB4FGiqLU",
       "title": "【NJPW Full Match】武藤敬司 vs 髙田延彦／1995.10.9 東京・東京ドーム『激突!! 新日本プロレス対UWFインターナショナル全面戦争』",
       "published": "2026-11-28T12:00:11+00:00",
       "promotion": "NJPW",
-      "views": 933361
+      "views": 939796
     },
     {
       "id": "QWl6p8P5fdE",
       "title": "Arranque AAA Sin Límite - Tlahuelilpan Parte 2 - Lucha Libre AAA",
       "published": "2014-11-01T18:28:58+00:00",
       "promotion": "AAA",
-      "views": 2751
+      "views": 2752
     },
     {
       "id": "SlUlBSOtH0M",
       "title": "Hijo del Perro Aguayo - Guerra de Titanes 2014 - Próximamente",
       "published": "2014-11-01T18:28:58+00:00",
       "promotion": "AAA",
-      "views": 4770
+      "views": 4771
     },
     {
       "id": "bM6UUMlzO5U",
