@@ -1,6 +1,164 @@
 {
-  "updatedAt": "2026-12-07T17:03:45Z",
+  "updatedAt": "2026-12-14T16:58:30Z",
   "articles": [
+    {
+      "id": "pc-week-2026-12-14-wwe",
+      "date": "2026-12-14",
+      "kind": "TV review",
+      "title": "WWE: Gable gets the last lock",
+      "dek": "Chad Gable reclaimed the Intercontinental Championship in Perth.",
+      "paragraphs": [
+        "Wrestlepalooza in Perth on December 12 gave Ethan Page plenty of hardware to work with: Chad Gable’s protective mask, an exposed turnbuckle and the Intercontinental Championship. Page removed the mask and targeted Gable’s nose in the televised contest. Gable answered with an Avalanche Angle Slam, a moonsault and, finally, the Ankle Lock that made Page submit and surrender his championship.",
+        "My take: the strongest detail was the change in vocabulary. Page kept finding objects; Gable found a hold. The rematch resolved its personal argument through the challenger’s established skill, rather than another visitor from ringside.",
+        "Page had stripped the corner. Gable repossessed the title."
+      ],
+      "sources": [
+        {
+          "title": "WWE official Wrestlepalooza results — December 12, 2026",
+          "url": "https://www.wwe.com/shows/wrestlepalooza/2026"
+        },
+        {
+          "title": "Fightful: Wrestlepalooza results — December 12",
+          "url": "https://www.fightful.com/wrestling-news/wwe-wrestlepalooza-results-12-12-kevin-owens-vs-sami-zayn-cm-punk-and-seth-rollins-team"
+        }
+      ],
+      "promotions": [
+        "WWE"
+      ]
+    },
+    {
+      "id": "pc-week-2026-12-14-aew",
+      "date": "2026-12-14",
+      "kind": "TV review",
+      "title": "AEW: Dragunov keeps the ankle and the address",
+      "dek": "Josh Alexander’s submission campaign ended with a D-Bomb.",
+      "paragraphs": [
+        "Collision’s December 12 visit to Monterrey put Ilja Dragunov’s National Championship through an ankle inspection. Josh Alexander attacked the leg repeatedly, disrupting bridges and returning to the ankle lock. Dragunov escaped, delivered a release powerbomb and finished with the D-Bomb to retain. The leg trouble was part of the match’s presentation; it is not a medical finding from this column.",
+        "My take: the defense worked because the damage changed the champion’s choices. A compromised bridge made Alexander’s strategy visible without needing a lecture from the commentary desk. Dragunov’s eventual burst therefore had something specific to overcome.",
+        "Alexander kept checking the foundation. The champion kept the building."
+      ],
+      "sources": [
+        {
+          "title": "AEW official Collision: Winter Is Coming results — December 12",
+          "url": "https://www.allelitewrestling.com/news/aew-collision-winter-is-coming-results-december-12-2026"
+        },
+        {
+          "title": "Sports Illustrated: Collision results and review — December 12",
+          "url": "https://www.si.com/fannation/wrestling/aew/aew-collision-results-dec12"
+        }
+      ],
+      "promotions": [
+        "AEW"
+      ]
+    },
+    {
+      "id": "pc-week-2026-12-14-nxt",
+      "date": "2026-12-14",
+      "kind": "TV review",
+      "title": "NXT: Grey takes the upstairs route",
+      "dek": "Kendal Grey regained the Women’s Championship at TLC.",
+      "paragraphs": [
+        "NXT TLC on December 12 ended with Kendal Grey retrieving the Women’s Championship above the ring, making Kelani Jordan the former champion. Grey tipped a ladder and sent Jordan through a table before climbing for the belt. Earlier, Noam Dar and Romeo Moreno took the Tag Team Championship from The Vanity Project in another TLC match, this one decided by pinfall.",
+        "My take: identical furniture need not mean identical rules. The women’s finish made the climb the destination, while the tag match required a conventional fall amid the wreckage. The distinction gave each championship change its own grammar.",
+        "Grey finished upstairs. The title office has a new tenant."
+      ],
+      "sources": [
+        {
+          "title": "NXT official TLC results — December 12, 2026",
+          "url": "https://www.wwe.com/shows/nxtple/nxt-tlc-2026/results"
+        },
+        {
+          "title": "Fightful: NXT TLC results — December 12",
+          "url": "https://www.fightful.com/wrestling/wwe-nxt-tlc-results-12-12-2026-kelani-jordan-vs-kendal-grey-grayson-waller-perros-del-mal-more/"
+        }
+      ],
+      "promotions": [
+        "NXT"
+      ]
+    },
+    {
+      "id": "pc-week-2026-12-14-tna",
+      "date": "2026-12-14",
+      "kind": "TV review",
+      "title": "TNA: Nemeth touches the fourth corner",
+      "dek": "Ryan’s intervention helped Nic finish the Guitar Strap Match.",
+      "paragraphs": [
+        "Impact’s December 10 broadcast gave Nic Nemeth and Elijah a guitar strap and four turnbuckles to settle their argument. Ryan Nemeth supplied an extra instrument, striking Elijah with a guitar. Nic eventually superkicked Elijah and reached the fourth corner to win. Trey Miguel and TJP then intervened when the Nemeths continued their attack.",
+        "My take: a match built around touching corners becomes less a race than a dispute over the route. Ryan’s assistance made the shortcut unmistakable, while the rescuers connected the finish to their coming tag championship challenge. The props carried the story instead of merely decorating it.",
+        "Four corners, one brother, no straight line."
+      ],
+      "sources": [
+        {
+          "title": "TNA official Impact results — December 10, 2026",
+          "url": "https://tnawrestling.com/news/tna-thursday-night-impact-on-amc-results-december-10-2026"
+        },
+        {
+          "title": "Fightful: December 10 Impact results",
+          "url": "https://www.fightful.com/wrestling-news/tna-impact-results-12-10-moose-and-matt-hardy-team-walk-with-elijah-strap-match"
+        }
+      ],
+      "promotions": [
+        "TNA"
+      ]
+    },
+    {
+      "id": "pc-week-2026-12-14-aaa",
+      "date": "2026-12-14",
+      "kind": "TV review",
+      "title": "AAA: James opens her account in Puebla",
+      "dek": "Kiana James defeated Faby Apache in her AAA debut.",
+      "paragraphs": [
+        "AAA’s December 12 broadcast from Puebla introduced Kiana James to the ring with a victory over Faby Apache, finished with a gutbuster. Elsewhere, Hipersónico beat Joaquin Wilde and Laredo Kid, pinning Wilde after a 450 Splash to reach the cruiserweight contender tournament final. Two arrivals, two different kinds of appointment: James began her AAA match record; Hipersónico advanced his championship pursuit.",
+        "My take: pairing an established opponent with a debut gives the newcomer an immediate measuring stick. Apache’s presence made James’s first result legible without an elaborate orientation packet. Hipersónico’s qualifying victory supplied a separate destination for the next show.",
+        "Puebla handled introductions. The bell skipped the small talk."
+      ],
+      "sources": [
+        {
+          "title": "Official AAA debut highlights distributed by WWE — December 12",
+          "url": "https://www.wwe.com/videos/kiana-james-debuts-against-faby-apache-lucha-libre-aaa-highlights-dec-12-2026"
+        },
+        {
+          "title": "AAA official videos index",
+          "url": "https://prod-www.luchalibreaaa.com/videos"
+        },
+        {
+          "title": "SoloWrestling: December 12 AAA results, published December 13",
+          "url": "https://solowrestling.com/us/new/151300-lucha-libre-aaa-on-fox-december-12-2026-coverage-and-results"
+        }
+      ],
+      "promotions": [
+        "AAA"
+      ]
+    },
+    {
+      "id": "pc-week-2026-12-14-njpw",
+      "date": "2026-12-14",
+      "kind": "Reported feature",
+      "title": "NJPW: Partners book separate appointments",
+      "dek": "World Tag League’s winners immediately proposed a singles title meeting.",
+      "paragraphs": [
+        "World Tag League finished in Kumamoto on December 13 with Aaron Wolf and Oleg Boltin defeating Dangerous Tekkers. Wolf pinned Taichi after the partners’ Mad Bomb, completing their victory over Taichi and Zack Sabre Jr. The winners then turned toward each other: Wolf proposed a NEVER Openweight title match, and Boltin offered his STRONG championship for a double-title meeting at the Tokyo Dome.",
+        "My take: that is an unusually brisk transition from shared achievement to individual ambition. The tournament win establishes cooperation; the proposed singles match tests what each partner believes he contributed. Friendship has acquired an itemized bill.",
+        "They won together. January’s conversation will require separate receipts."
+      ],
+      "sources": [
+        {
+          "title": "NJPW official report syndicated by Sports Navi — December 13",
+          "url": "https://sports.yahoo.co.jp/official/detail/2026121300047-spnaviow"
+        },
+        {
+          "title": "PWInsider: World Tag League final results — December 13",
+          "url": "https://pwinsider.com/article/214590/1213-njpw-world-tag-league-final-results-from-kumamoto-japan.html?p=1"
+        },
+        {
+          "title": "Fightful: World Tag League final — December 13",
+          "url": "https://www.fightful.com/wrestling/njpw-world-tag-league-results-12-13-26-tournament-final-takes-place/"
+        }
+      ],
+      "promotions": [
+        "NJPW"
+      ]
+    },
     {
       "id": "pc-week-2026-12-07-wwe",
       "date": "2026-12-07",
