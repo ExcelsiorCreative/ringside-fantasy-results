@@ -1,7 +1,13 @@
 {
   "generator": "TheBigRoomXXL/tinyfeed v1.5.0",
-  "fetchedAt": "2026-12-19T01:37:05Z",
-  "failed": [],
+  "fetchedAt": "2026-12-19T06:56:44Z",
+  "failed": [
+    "WWE",
+    "AEW",
+    "TNA",
+    "NXT",
+    "AAA"
+  ],
   "items": [
     {
       "id": "ZWRLWnQ5NFc",
@@ -109,11 +115,18 @@
       "views": 10586
     },
     {
+      "id": "g6ccuW88EvI",
+      "title": "【NJPW Full Match】棚橋弘至 vs オカダ・カズチカ／2026.1.4 東京ドーム『WRESTLE KINGDOM 20 in 東京ドーム 棚橋弘至引退』",
+      "published": "2026-12-18T12:42:51+00:00",
+      "promotion": "NJPW",
+      "views": null
+    },
+    {
       "id": "pRIfjTPqBAU",
       "title": "Road to TOKYO DOME オープニングVTR／12.19 群馬・ZACROSアリーナぬまた〜12.21 東京・後楽園ホール",
       "published": "2026-12-18T11:00:26+00:00",
       "promotion": "NJPW",
-      "views": 30151
+      "views": null
     },
     {
       "id": "5z5iRNAsdHQ",
@@ -127,7 +140,7 @@
       "title": "【速報】ナッツRVが東京ドーム大会のプラチナスポンサーに電撃決定！さらにウルフアロン＆棚橋弘至社長がキャンピングカーショーに大潜入！荒木社長との超貴重なスペシャル対談も！",
       "published": "2026-12-18T09:00:36+00:00",
       "promotion": "NJPW",
-      "views": 19860
+      "views": null
     },
     {
       "id": "_L9I2fE1f8Y",
@@ -197,7 +210,7 @@
       "title": "【インタビュー】ジョン・モクスリー「誰の血が流れようと知ったこっちゃない」-  鷹木信悟 vs ジョン・モクスリー／2027.1.4 東京ドーム #njpw #njwk21",
       "published": "2026-12-17T09:00:38+00:00",
       "promotion": "NJPW",
-      "views": 38290
+      "views": null
     },
     {
       "id": "cCkclrTZKU4",
@@ -246,7 +259,7 @@
       "title": "【速報】辻 陽太 2026年度プロレス大賞MVP受賞！",
       "published": "2026-12-16T20:00:01+00:00",
       "promotion": "NJPW",
-      "views": 42579
+      "views": null
     },
     {
       "id": "jEXOqQvGDEs",
@@ -281,14 +294,14 @@
       "title": "【MJFってどんな選手？】1月4日東京ドームを前に「AEW」を20分で解説！試合映像盛りだくさん＆エル・デスペラードが語る選手像＆ドーム観戦の魅力も！／2027.1.4 東京ドーム #njwk21",
       "published": "2026-12-15T09:13:09+00:00",
       "promotion": "NJPW",
-      "views": 95371
+      "views": null
     },
     {
       "id": "uh3swZvGhw8",
       "title": "【インタビュー】MJF「俺がチャンスを与えてやるから感謝しろ」大岩陵平 vs MJF／2027.1.4 東京ドーム #njpw #njwk21",
       "published": "2026-12-15T03:00:03+00:00",
       "promotion": "NJPW",
-      "views": 83647
+      "views": null
     },
     {
       "id": "zadhwkXTZIc",
@@ -309,7 +322,7 @@
       "title": "定時で上がれ！ドームへ急げ！仕事終わりでもイッテンヨンはまだ間に合う！",
       "published": "2026-12-14T09:00:12+00:00",
       "promotion": "NJPW",
-      "views": 21084
+      "views": null
     },
     {
       "id": "6Jh4C76m0qg",
@@ -330,35 +343,28 @@
       "title": "【NJPW Full Match】Yuto-Ice＆OSKAR vs ザック・セイバーJr.＆タイチ／ナッツRV Presents WORLD TAG LEAGUE 2026",
       "published": "2026-12-12T06:00:05+00:00",
       "promotion": "NJPW",
-      "views": 136055
+      "views": null
     },
     {
       "id": "ITPXtSpqkbQ",
       "title": "【NJPW Full Match】ウルフアロン＆ボルチン・オレッグ vs 鷹木信悟＆ドリラ・モロニー／ナッツRV Presents WORLD TAG LEAGUE 2026",
       "published": "2026-12-12T06:00:05+00:00",
       "promotion": "NJPW",
-      "views": 103357
+      "views": null
     },
     {
       "id": "Ka3up5BdoCQ",
       "title": "ナッツRV Presents WORLD TAG LEAGUE 2026 決勝戦オープニングVTR／12.13 熊本・グランメッセ熊本",
       "published": "2026-12-12T00:00:32+00:00",
       "promotion": "NJPW",
-      "views": 14631
+      "views": null
     },
     {
       "id": "0L5L7U9pTFE",
       "title": "【煽りVTR】ウルフアロン＆ボルチン・オレッグ vs ザック・セイバーJr.＆タイチ - 『WORLD TAG LEAGUE 2026』決勝戦／12.13 熊本・グランメッセ熊本",
       "published": "2026-12-12T00:00:24+00:00",
       "promotion": "NJPW",
-      "views": 37885
-    },
-    {
-      "id": "yK7cLt5DMng",
-      "title": "【新日本プロレス】ナッツRV presents ウルフアロンととことん話そう！〜ナッツRV社員編〜！ウルフが巨大なキャンピングカー工場に大潜入＆社員さんと飲み会を開催で本音続々！",
-      "published": "2026-12-11T09:00:26+00:00",
-      "promotion": "NJPW",
-      "views": 36219
+      "views": null
     },
     {
       "id": "QWl6p8P5fdE",
