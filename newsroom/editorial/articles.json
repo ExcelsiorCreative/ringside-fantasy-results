@@ -1,6 +1,164 @@
 {
-  "updatedAt": "2026-12-14T16:58:30Z",
+  "updatedAt": "2026-12-21T17:03:56Z",
   "articles": [
+    {
+      "id": "pc-week-2026-12-21-wwe",
+      "date": "2026-12-21",
+      "kind": "TV review",
+      "title": "WWE | Priest finds a foothold",
+      "dek": "A rope-assisted pin moved the United States Championship from Trick Williams to Damian Priest.",
+      "paragraphs": [
+        "On December 18, SmackDown gave Damian Priest the United States Championship and the bottom rope a supporting credit. Priest caught Trick Williams with a quick pin, using the rope for leverage. Williams answered after the bell by striking the new champion with the belt he had just lost.",
+        "To my eye, that finish does two jobs in one short trip. Priest gets the win, and Williams gets a specific grievance for the next time they share a ring. The belt shot also lets the former champion turn his frustration into a decision the audience can judge.",
+        "The referee counted to three. Williams was still counting the rope."
+      ],
+      "sources": [
+        {
+          "title": "WWE SmackDown official results, December 18",
+          "url": "https://www.wwe.com/shows/smackdown/2026-12-18"
+        },
+        {
+          "title": "Fightful SmackDown results, December 18",
+          "url": "https://www.fightful.com/wrestling-news/wwe-smackdown-results-12-18-2026-two-title-matches-sami-zayn-blake-monroe-more"
+        }
+      ],
+      "promotions": [
+        "WWE"
+      ]
+    },
+    {
+      "id": "pc-week-2026-12-21-aew",
+      "date": "2026-12-21",
+      "kind": "TV review",
+      "title": "AEW | The belt goes up, MJF follows",
+      "dek": "MJF defeated Kyle Fletcher at Worlds End to win the vacant AEW World Championship.",
+      "paragraphs": [
+        "At Worlds End on December 19, Kyle Fletcher got within reach of the vacant AEW World Championship and watched it rise. MJF had found the controls. Fletcher returned the favor and smashed the panel, leaving the prize high enough to require the ladder advertised on the bill.",
+        "The finish belonged to MJF, who put Fletcher through a ladder with a Tombstone and climbed to retrieve the belt. To my eye, the control panel was the evening's best bit of character work. MJF looked for every shortcut a man could take while faced with a perfectly serviceable ladder.",
+        "The elevator was out. The fourth reign took the stairs."
+      ],
+      "sources": [
+        {
+          "title": "AEW Worlds End official results, December 19 event, published December 20",
+          "url": "https://www.allelitewrestling.com/news/aew-worlds-end-results-december-19-2026"
+        },
+        {
+          "title": "Fightful Worlds End results, December 19",
+          "url": "https://www.fightful.com/wrestling/aew-worlds-end-results-12-19-2026-kyle-fletcher-vs-mjf-in-a-ladder-match-c2-finals-mercedes-mone-vs-starlight-kid-more/"
+        }
+      ],
+      "promotions": [
+        "AEW"
+      ]
+    },
+    {
+      "id": "pc-week-2026-12-21-nxt",
+      "date": "2026-12-21",
+      "kind": "TV review",
+      "title": "NXT | Fatu gets three with room to spare",
+      "dek": "Zilla Fatu pinned North American Champion Jackson Drake in a six-man tag.",
+      "paragraphs": [
+        "December 15 gave Zilla Fatu another encounter with Jackson Drake, this time with the tag champions on his side. Fatu and Ultranueva defeated The Vanity Project after the referee ejected Myka Lockwood for attempting to interfere. Fatu caught Drake with a pop-up Samoan drop and pinned him after Triple Z. Drake still holds the North American Championship.",
+        "To my eye, the result makes a clean follow-up to TLC, where Lockwood put Drake's foot on the rope to save him. This time the official removed her before the decisive count. The same grievance got a different ending.",
+        "Fatu collected three. Drake still has the belt and a pinfall to explain."
+      ],
+      "sources": [
+        {
+          "title": "NXT official results, December 15",
+          "url": "https://www.wwe.com/shows/wwenxt/2026-12-15"
+        },
+        {
+          "title": "Fightful NXT results, December 15",
+          "url": "https://www.fightful.com/wrestling/wwe-nxt-results-12-15-kendal-grey-appears-aaa-trios-titles-bout/"
+        },
+        {
+          "title": "NXT TLC official results, December 12, for context",
+          "url": "https://www.wwe.com/shows/nxtple/nxt-tlc-2026/results"
+        }
+      ],
+      "promotions": [
+        "NXT"
+      ]
+    },
+    {
+      "id": "pc-week-2026-12-21-tna",
+      "date": "2026-12-21",
+      "kind": "TV review",
+      "title": "TNA | Black closes the concession stand",
+      "dek": "Elayna Black pinned M by Elegance for the Knockouts Television Championship.",
+      "paragraphs": [
+        "On the December 17 iMPACT! broadcast, M by Elegance threw popcorn in Elayna Black's face. Later, the defending Knockouts Television Champion took her belt up the ramp. Heather Reckless blocked the departure, and Black brought M back inside to win with Blackout. That was one of two changes on the five-title card. AJ Francis took the International Championship from Jason Hotch with Down Payment.",
+        "My read is that the opening match made a small prop count. The popcorn established what M was willing to do with anything within reach. Grabbing the belt extended the same idea to the exit.",
+        "The snack went flying. The championship stayed for the closing credits."
+      ],
+      "sources": [
+        {
+          "title": "TNA official iMPACT! results, December 17 broadcast",
+          "url": "https://tnawrestling.com/news/tna-thursday-night-impact-on-amc-results-december-17-2026"
+        },
+        {
+          "title": "Fightful iMPACT! results, December 17 broadcast",
+          "url": "https://www.fightful.com/wrestling-news/tna-impact-results-12-17-five-title-matches/"
+        }
+      ],
+      "promotions": [
+        "TNA"
+      ]
+    },
+    {
+      "id": "pc-week-2026-12-21-aaa",
+      "date": "2026-12-21",
+      "kind": "TV review",
+      "title": "AAA | The lumberjacks leave, Rusev arrives",
+      "dek": "El Grande Americano retained the Mega Championship in Guadalajara before an unexpected debut.",
+      "paragraphs": [
+        "At Guerra de Titanes on December 19, El Grande Americano defended the Mega Championship against Dominik Mysterio with lumberjacks at ringside and Team Mexico allies barred from the building. The ringside brawl eventually cleared the floor. Americano pinned Mysterio after an Aztec Headbutt. Then Rusev made his AAA debut, attacked the champion and put him in the Accolade.",
+        "To my eye, the surprise worked because the night spent so much time telling us who could be near the ring. Once the lumberjacks disappeared, the champion had a moment to celebrate. Rusev made it a short moment.",
+        "The guest list was long. The last arrival hadn't RSVP'd."
+      ],
+      "sources": [
+        {
+          "title": "Official AAA Guerra de Titanes results via WWE",
+          "url": "https://www.wwe.com/shows/aaa/aaa-guerra-de-titanes-2026-results"
+        },
+        {
+          "title": "POST Wrestling on Guerra de Titanes night one, published December 20",
+          "url": "https://www.postwrestling.com/2026/12/20/aaa-guerra-de-titanes-results-marisela-pena-returns-to-confront-her-son-rusev-targets-el-grande-americano/"
+        }
+      ],
+      "promotions": [
+        "AAA"
+      ]
+    },
+    {
+      "id": "pc-week-2026-12-21-njpw",
+      "date": "2026-12-21",
+      "kind": "Reported feature",
+      "title": "NJPW | Yuto-Ice takes the last shift",
+      "dek": "Unbound Co. cleared its first defense of the NEVER Openweight Six-Man Tag Team Championship.",
+      "paragraphs": [
+        "At Korakuen Hall on December 20, Unbound Co. made its first defense of the NEVER Openweight Six-Man Tag Team Championship. Jeff Cobb, OSKAR and Yuto-Ice defeated TMDK's Ryohei Oiwa, Kosei Fujita and Hartley Jackson. Yuto-Ice pinned Jackson after a running knee, ending a match that had opened with all six brawling.",
+        "My read is that the appeal of this defense was its narrowing focus. Six wrestlers made the opening racket, but the decisive exchange brought the match back to the two men who had spent time trading shots in the corner. Jackson kicked out of the suplex. The knee settled the count.",
+        "Six clocked in. Yuto-Ice punched out last."
+      ],
+      "sources": [
+        {
+          "title": "NJPW official Road to Tokyo Dome card and results, December 20",
+          "url": "https://www.njpw.co.jp/tournament/card/654883"
+        },
+        {
+          "title": "NJPW official preview, December 15",
+          "url": "https://www.njpw1972.com/688902"
+        },
+        {
+          "title": "Pro Wrestling Dot Net Road to Tokyo Dome results, December 20",
+          "url": "https://prowrestling.net/site/2026/12/20/njpw-road-to-tokyo-dome-results-12-20-vetters-review-of-jeff-cobb-oskar-and-yuto-ice-vs-hartley-jackson-ryohei-oiwa-and-kosei-fujita-for-the-never-openweight-six-man-tag-titles/"
+        }
+      ],
+      "promotions": [
+        "NJPW"
+      ]
+    },
     {
       "id": "pc-week-2026-12-14-wwe",
       "date": "2026-12-14",
