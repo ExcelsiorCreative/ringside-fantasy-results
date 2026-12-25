@@ -1,350 +1,357 @@
 {
   "generator": "TheBigRoomXXL/tinyfeed v1.5.0",
-  "fetchedAt": "2026-12-25T01:55:38Z",
+  "fetchedAt": "2026-12-25T08:53:01Z",
   "failed": [],
   "items": [
+    {
+      "id": "z2qfYVfo_Wg",
+      "title": "【音声のみ】外道選手のPodcast『Junk Yard Radio』第47回「外道、1泊5日のドイツ遠征に行く。」完結編",
+      "published": "2026-12-25T08:00:08+00:00",
+      "promotion": "NJPW",
+      "views": 98
+    },
+    {
+      "id": "1HP5Rb6c-Ag",
+      "title": "Danhausen’s Very Nice, Very Naughty SmackDown: WWE Now, Dec. 25, 2026",
+      "published": "2026-12-25T05:01:25+00:00",
+      "promotion": "WWE",
+      "views": 28282
+    },
+    {
+      "id": "yep7IJ59OMI",
+      "title": "【チケット発売中！】2027年1月4日東京ドーム『闘魂55年 WRESTLE KINGDOM 21 in 東京ドーム』",
+      "published": "2026-12-25T05:00:31+00:00",
+      "promotion": "NJPW",
+      "views": 21542
+    },
+    {
+      "id": "gPCxwz8WajI",
+      "title": "Christmas SURPRISE 12-Person Tag Team Match | TNA iMPACT! December 24, 2026",
+      "published": "2026-12-25T04:00:03+00:00",
+      "promotion": "TNA",
+      "views": 26297
+    },
+    {
+      "id": "JcbIAPPEnTM",
+      "title": "Jason Hotch vs. Mustafa Ali: STEEL CAGE (FULL MATCH) | TNA Lockdown 2026",
+      "published": "2026-12-25T03:30:17+00:00",
+      "promotion": "TNA",
+      "views": 12454
+    },
+    {
+      "id": "3p1WTjHen3g",
+      "title": "イッテンヨンまであと10日！棚橋弘至が選ぶ印象に残っているイッテンヨンの試合",
+      "published": "2026-12-25T03:00:17+00:00",
+      "promotion": "NJPW",
+      "views": 3963
+    },
     {
       "id": "gnZEAKWdezA",
       "title": "The Toni Storm Tapes | Episode 5 Trailer",
       "published": "2026-12-25T00:00:21+00:00",
       "promotion": "AEW",
-      "views": 1379
+      "views": 14417
     },
     {
       "id": "VICLtSnq2aQ",
       "title": "Big Cass brutalizes Joe Hendry: WWE Main Event highlights, Dec. 23, 2026",
       "published": "2026-12-24T17:00:23+00:00",
       "promotion": "WWE",
-      "views": 66242
+      "views": 107016
     },
     {
       "id": "1XiVNpcobEQ",
       "title": "Shiloh Hill takes down Kit Wilson: WWE Main Event highlights, Dec. 23, 2026",
       "published": "2026-12-24T16:00:37+00:00",
       "promotion": "WWE",
-      "views": 59776
+      "views": 83520
     },
     {
       "id": "TA1ICeK0TFE",
       "title": "FULL MATCH: Shiloh Hill & Skylar Raye vs. Stacks & Arianna Grace | Mixed Tag: NXT, Dec. 23, 2025",
       "published": "2026-12-24T15:00:13+00:00",
       "promotion": "NXT",
-      "views": 10193
+      "views": 13445
     },
     {
       "id": "laN4PoRYxHs",
       "title": "FULL MATCH: IYO SKY vs. Asuka: Backlash 2026",
       "published": "2026-12-24T14:00:35+00:00",
       "promotion": "WWE",
-      "views": 161233
+      "views": 240000
     },
     {
       "id": "bnLbKIZdN34",
       "title": "Every title change of 2026: WWE Playlist",
       "published": "2026-12-24T13:00:16+00:00",
       "promotion": "WWE",
-      "views": 69253
+      "views": 84204
     },
     {
       "id": "DrtTWfo64fQ",
       "title": "FULL MATCH: Riho vs Saraya | AEW Dynamite, 12/20/23",
       "published": "2026-12-24T12:00:08+00:00",
       "promotion": "AEW",
-      "views": 32495
+      "views": 39278
     },
     {
       "id": "QaS7BywrH2k",
       "title": "【ヒストリー】SHO・YOHの14年  - 切っても切れない愛と宿命 - IWGPジュニアヘビー級選手権試合／2027.1.4 東京・東京ドーム #njwk21",
       "published": "2026-12-24T11:00:37+00:00",
       "promotion": "NJPW",
-      "views": 135244
+      "views": 171915
     },
     {
       "id": "uewEZkYEVsc",
       "title": "定時で上がれ！ドームへ急げ！仕事終わりでもイッテンヨンはまだ間に合う！ #njwk21",
       "published": "2026-12-24T10:00:27+00:00",
       "promotion": "NJPW",
-      "views": 4695
+      "views": 5090
     },
     {
       "id": "WynX-2LGI2k",
       "title": "EXCLUSIVE: Mustafa Ali addresses AEW debut! | AEW Dynamite Holiday Bash 2026",
       "published": "2026-12-24T09:00:29+00:00",
       "promotion": "AEW",
-      "views": 57737
+      "views": 67375
     },
     {
       "id": "fynhYdM09Ks",
       "title": "MJF's night went from BAD to WORSE! | AEW Dynamite: Holiday Bash 2026",
       "published": "2026-12-24T05:00:29+00:00",
       "promotion": "AEW",
-      "views": 129370
+      "views": 141370
     },
     {
       "id": "sredimFGmh0",
       "title": "MJF's night went from BAD to WORSE! | AEW Dynamite: Holiday Bash 2026",
       "published": "2026-12-24T05:00:22+00:00",
       "promotion": "AEW",
-      "views": 175371
+      "views": 194533
     },
     {
       "id": "WsypUJBVPxQ",
       "title": "Konosuke Takeshita vs Nick Wayne vs Wardlow | AEW Dynamite: Holiday Bash 2026",
       "published": "2026-12-24T04:55:37+00:00",
       "promotion": "AEW",
-      "views": 37050
+      "views": 41839
     },
     {
       "id": "SPiTsxt1xUw",
       "title": "Konosuke Takeshita vs Nick Wayne vs Wardlow | AEW Dynamite: Holiday Bash 2026",
       "published": "2026-12-24T04:55:20+00:00",
       "promotion": "AEW",
-      "views": 69593
+      "views": 75801
     },
     {
       "id": "CB_dhN9xIVU",
       "title": "Mustafa Ali picks up the win in All Elite Wrestling debut! | AEW Dynamite: Holiday Bash 2026",
       "published": "2026-12-24T04:50:26+00:00",
       "promotion": "AEW",
-      "views": 72086
+      "views": 78704
     },
     {
       "id": "Ub1AjCI9mts",
       "title": "Mustafa Ali picks up the win in All Elite Wrestling debut! | AEW Dynamite: Holiday Bash 2026",
       "published": "2026-12-24T04:50:23+00:00",
       "promotion": "AEW",
-      "views": 42389
+      "views": 46771
     },
     {
       "id": "k1TZDYPjlbU",
       "title": "Darby Allin IMMEDIATELY goes from one challenger to another! | AEW Dynamite: Holiday Bash 2026",
       "published": "2026-12-24T04:45:39+00:00",
       "promotion": "AEW",
-      "views": 108027
+      "views": 115029
     },
     {
       "id": "G67M0o5eXSU",
       "title": "Kyle Fletcher challenges Darby Allin to TNT Championship match! | AEW Dynamite: Holiday Bash 2026",
       "published": "2026-12-24T04:40:11+00:00",
       "promotion": "AEW",
-      "views": 64019
-    },
-    {
-      "id": "nwpmOILDzNk",
-      "title": "Has Ricochet turned over a new leaf? | AEW Dynamite: Holiday Bash 2026",
-      "published": "2026-12-24T04:35:02+00:00",
-      "promotion": "AEW",
-      "views": 57872
+      "views": 70844
     },
     {
       "id": "eHzb_z-MX3w",
       "title": "【インタビュー】大岩陵平「“ビッグロック”でMJFを東京ドームに沈めてやる」大岩陵平 vs MJF／2027.1.4 東京ドーム #njpw #njwk21",
       "published": "2026-12-24T04:00:13+00:00",
       "promotion": "NJPW",
-      "views": 19206
+      "views": 20420
     },
     {
       "id": "ptf-q--BeeI",
       "title": "イッテンヨンまであと11日！棚橋弘至が選ぶ印象に残っているイッテンヨンの試合",
       "published": "2026-12-24T03:00:35+00:00",
       "promotion": "NJPW",
-      "views": 10121
+      "views": 10844
     },
     {
       "id": "X4Re4oS3Xs4",
       "title": "Top 10 WWE NXT moments: WWE Top 10, Dec. 22, 2026",
       "published": "2026-12-23T20:00:17+00:00",
       "promotion": "WWE",
-      "views": 118960
+      "views": 125452
     },
     {
       "id": "LyuRAWikXVk",
       "title": "EVERY Big Return and Debut in 2026",
       "published": "2026-12-23T19:08:50+00:00",
       "promotion": "TNA",
-      "views": 54684
+      "views": 79027
     },
     {
       "id": "k2Em1_sdL6Y",
       "title": "Best of Kelani Jordan in NXT | Battles with Perez, Ruca, Grey and more!",
       "published": "2026-12-23T15:00:32+00:00",
       "promotion": "NXT",
-      "views": 25696
+      "views": 27307
     },
     {
       "id": "Vsab0DT60WI",
       "title": "【事件】MJFが新日本プロレス事務所に乗り込んできた… - 大岩陵平 vs MJF／2027.1.4 東京・東京ドーム  #njwk21",
       "published": "2026-12-23T13:15:55+00:00",
       "promotion": "NJPW",
-      "views": 87728
+      "views": 89758
     },
     {
       "id": "VbplTmJRr9A",
       "title": "イッテンヨンまであと12日！棚橋弘至が選ぶ印象に残っているイッテンヨンの試合",
       "published": "2026-12-23T03:00:29+00:00",
       "promotion": "NJPW",
-      "views": 11943
+      "views": 12073
     },
     {
       "id": "NqZ1q8-Tajg",
       "title": "TNA Final Resolution 2009 (FULL EVENT) | Styles vs. Daniels, Angle vs. Wolfe",
       "published": "2026-12-22T22:00:24+00:00",
       "promotion": "TNA",
-      "views": 24364
+      "views": 25984
     },
     {
       "id": "Rypa0wxOAcQ",
       "title": "BDE vs. Nathan Black | TNA Xplosion December 18, 2026",
       "published": "2026-12-22T17:02:54+00:00",
       "promotion": "TNA",
-      "views": 18369
+      "views": 19646
     },
     {
       "id": "Dw8bWop0at4",
       "title": "FULL MATCH: Tony D'Angelo vs. Grayson Waller vs. Cruz Montana vs. Zilla Fatu: NXT Heatwave 2026",
       "published": "2026-12-22T15:00:36+00:00",
       "promotion": "NXT",
-      "views": 65251
+      "views": 68265
     },
     {
       "id": "5N6faJHiUoE",
       "title": "イッテンヨンまであと13日！棚橋弘至が選ぶ印象に残っているイッテンヨンの試合",
       "published": "2026-12-22T03:00:31+00:00",
       "promotion": "NJPW",
-      "views": 11637
+      "views": 11746
     },
     {
       "id": "1UChGZcqMnA",
       "title": "【衝撃】MJFが後楽園ホールに現れた！ - 大岩陵平 vs MJF／2027.1.4 東京・東京ドーム",
       "published": "2026-12-22T01:30:38+00:00",
       "promotion": "NJPW",
-      "views": 132378
+      "views": 133880
     },
     {
       "id": "6hCdYi88gj4",
       "title": "TOP 10 Moments from TNA iMPACT! December 17, 2026",
       "published": "2026-12-21T22:00:02+00:00",
       "promotion": "TNA",
-      "views": 14445
+      "views": 15032
     },
     {
       "id": "h58Ymm6wrEA",
       "title": "Léi Yǐng Lee vs. Xia Brookside: Knockouts World Title (FULL MATCH) | TNA Slammiversary 2026",
       "published": "2026-12-21T17:00:30+00:00",
       "promotion": "TNA",
-      "views": 56309
+      "views": 57060
     },
     {
       "id": "hCdTNX6cZqM",
       "title": "FULL EPISODE: Williams vs. Dar; Perez vs. Paxley | WWE NXT, Mar. 19, 2024",
       "published": "2026-12-21T13:00:31+00:00",
       "promotion": "NXT",
-      "views": 20937
+      "views": 21194
     },
     {
       "id": "X2lfrEhzAO4",
       "title": "【速報🇲🇽】ミスティコのパートナーはマスカラ・ドラダ！ - IWGPジュニアタッグ王座決定3WAYマッチ／2027.1.4 東京・東京ドーム",
       "published": "2026-12-21T12:16:24+00:00",
       "promotion": "NJPW",
-      "views": 11689
+      "views": 11738
     },
     {
       "id": "pZF38qkvl7Q",
       "title": "【インタビュー】辻陽太「オマエの人生をぶつけてこい」 - IWGPヘビー級選手権試合／2027.1.4 東京ドーム #njpw #njwk21",
       "published": "2026-12-21T07:00:13+00:00",
       "promotion": "NJPW",
-      "views": 22922
+      "views": 23098
     },
     {
       "id": "249dK2Wof70",
       "title": "2010 TNA iMPACT Marathon!",
       "published": "2026-12-21T05:56:40+00:00",
       "promotion": "TNA",
-      "views": 35874
+      "views": 36370
     },
     {
       "id": "W6nWFFR2TTE",
       "title": "イッテンヨンまであと14日！棚橋弘至が選ぶ印象に残っているイッテンヨンの試合",
       "published": "2026-12-21T03:00:18+00:00",
       "promotion": "NJPW",
-      "views": 13803
+      "views": 13852
     },
     {
       "id": "Jlhi4sNX9fg",
       "title": "20-Man Steel Cage Gauntlet Match for Lethal Lockdown Captaincy | TNA iMPACT! March 26, 2009",
       "published": "2026-12-20T17:42:55+00:00",
       "promotion": "TNA",
-      "views": 37967
+      "views": 49204
     },
     {
       "id": "Vc7F7ujjkLs",
       "title": "FULL EPISODE: Paxley surprises Perez; Hail & Henley vs. Dame & James | WWE NXT, Mar. 12, 2024",
       "published": "2026-12-20T13:00:32+00:00",
       "promotion": "NXT",
-      "views": 38583
+      "views": 38748
     },
     {
       "id": "QVL5e3SsIPg",
       "title": "2009 TNA iMPACT Marathon!",
       "published": "2026-12-20T05:53:08+00:00",
       "promotion": "TNA",
-      "views": 42681
+      "views": 43088
     },
     {
       "id": "TOK-Onw0MeM",
       "title": "The Hardys Re-Sign With TNA!",
       "published": "2026-12-20T03:01:41+00:00",
       "promotion": "TNA",
-      "views": 17708
+      "views": 17803
     },
     {
       "id": "ebifX6cGADc",
       "title": "【インタビュー】鷹木信悟「テレビでは放送できないような試合になるだろう」 - 鷹木信悟 vs ジョン・モクスリー／2027.1.4 東京ドーム #njpw #njwk21",
       "published": "2026-12-20T03:00:18+00:00",
       "promotion": "NJPW",
-      "views": 58688
+      "views": 59072
     },
     {
       "id": "5CI4J-t2yBg",
       "title": "X-Division Dream Team Unites For Tag Title Challenge | TNA iMPACT! December 17, 2026",
       "published": "2026-12-19T18:00:23+00:00",
       "promotion": "TNA",
-      "views": 41717
+      "views": 42299
     },
     {
       "id": "gc_raYtfH8s",
       "title": "Total Nonstop ANARCHY in Knockouts Title Match | TNA iMPACT! December 17, 2026",
       "published": "2026-12-19T15:00:38+00:00",
       "promotion": "TNA",
-      "views": 122129
-    },
-    {
-      "id": "g6ccuW88EvI",
-      "title": "【NJPW Full Match】棚橋弘至 vs オカダ・カズチカ／2026.1.4 東京ドーム『WRESTLE KINGDOM 20 in 東京ドーム 棚橋弘至引退』",
-      "published": "2026-12-19T11:00:07+00:00",
-      "promotion": "NJPW",
-      "views": 210354
-    },
-    {
-      "id": "E_TGGOXpldg",
-      "title": "AJ Francis WINS TNA International Title! | TNA iMPACT! December 17, 2026",
-      "published": "2026-12-18T18:00:30+00:00",
-      "promotion": "TNA",
-      "views": 39713
-    },
-    {
-      "id": "UAIyaP9Nv1k",
-      "title": "Leon Slater vs. Rich Swann for the TNA World Title (FULL MATCH) | TNA iMPACT! December 17, 2026",
-      "published": "2026-12-18T15:00:29+00:00",
-      "promotion": "TNA",
-      "views": 37913
-    },
-    {
-      "id": "pRIfjTPqBAU",
-      "title": "Road to TOKYO DOME オープニングVTR／12.19 群馬・ZACROSアリーナぬまた〜12.21 東京・後楽園ホール",
-      "published": "2026-12-18T11:00:26+00:00",
-      "promotion": "NJPW",
-      "views": 46771
+      "views": 123553
     },
     {
       "id": "QWl6p8P5fdE",
