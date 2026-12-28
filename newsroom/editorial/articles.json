@@ -1,6 +1,160 @@
 {
-  "updatedAt": "2026-12-21T17:03:56Z",
+  "updatedAt": "2026-12-28T17:04:39Z",
   "articles": [
+    {
+      "id": "pc-week-2026-12-28-wwe",
+      "date": "2026-12-28",
+      "kind": "TV review",
+      "title": "WWE | The tire iron has custody",
+      "dek": "Keys keeps the belt; Reigns keeps the championship.",
+      "paragraphs": [
+        "Raw’s December 21 main event settled custody of a belt rather than ownership of a championship. Royce Keys beat Solo Sikoa after Jaida Parker supplied a tire iron and distracted the referee. Keys left with Roman Reigns’ World Heavyweight Title belt; the match did not make him its recognized champion.",
+        "My take: the prop gives this feud a pleasantly literal grievance. Reigns’ allies cannot simply demand respect; somebody has to fetch the luggage. The 946 then overwhelmed Sikoa, The Usos and Seth Rollins, making the attempted recovery look expensive.",
+        "The referee handled the count. The tire iron handled the property dispute. Somewhere, a hardware aisle deserves a booking fee."
+      ],
+      "sources": [
+        {
+          "title": "WWE Raw official results, December 21",
+          "url": "https://www.wwe.com/shows/raw/2026-12-21/results"
+        },
+        {
+          "title": "Fightful Raw results, December 21",
+          "url": "https://www.fightful.com/wrestling-news/wwe-raw-results-12-21-2026-roxanne-perez-vs-becky-lynch-bloodline-appears-iyo-sky-update-more"
+        }
+      ],
+      "promotions": [
+        "WWE"
+      ]
+    },
+    {
+      "id": "pc-week-2026-12-28-aew",
+      "date": "2026-12-28",
+      "kind": "TV review",
+      "title": "AEW | Ali clocks in upstairs",
+      "dek": "A mystery partner makes his introduction from the top rope.",
+      "paragraphs": [
+        "December 23 Dynamite introduced Mustafa Ali as FTR’s mystery partner in Top Guy Enterprises. Ali, Dax Harwood and Cash Wheeler defeated Mike Bailey, Místico and Máscara Dorada. FTR supplied the Shatter Machine; Ali followed with a 450 Splash and pinned Dorada. The debut came with a result attached.",
+        "My take: pairing the newcomer with two established mechanics spared the introduction a long sales pitch. The audience got an affiliation, an opponent and a finish before anyone needed to explain the corporate stationery. Ali’s first assignment was closing the deal.",
+        "Top Guy Enterprises may sound like a firm that invoices for parking. Its newest employee prefers arriving from the ceiling."
+      ],
+      "sources": [
+        {
+          "title": "AEW Dynamite Holiday Bash official results, December 23",
+          "url": "https://www.allelitewrestling.com/news/aew-dynamite-holiday-bash-results-december-23-2026"
+        },
+        {
+          "title": "Fightful Dynamite Holiday Bash results, December 23",
+          "url": "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-results-12-23-2026-mjf-appears-more-set/"
+        }
+      ],
+      "promotions": [
+        "AEW"
+      ]
+    },
+    {
+      "id": "pc-week-2026-12-28-nxt",
+      "date": "2026-12-28",
+      "kind": "TV review",
+      "title": "NXT | Ringside has a loophole",
+      "dek": "Jackson Drake keeps his title and his most useful accomplice.",
+      "paragraphs": [
+        "NXT’s December 22 broadcast barred Brad Baylor and Ricky Smokes from ringside for Jackson Drake’s North American Championship defense against Zilla Fatu. Myka Lockwood remained available. Drake distracted the referee with an exposed turnbuckle, Lockwood struck Fatu, and the champion finished with a 450 Splash.",
+        "My take: the restriction made the interference legible. Viewers could count the excluded helpers and spot the one the wording missed. Fatu’s earlier kickout from Drake’s exposed knee gave the challenger resistance before the paperwork supplied the escape route.",
+        "Drake retained his championship. NXT’s next ringside ban might benefit from a longer guest list and somebody willing to read the fine print."
+      ],
+      "sources": [
+        {
+          "title": "NXT official results, December 22 broadcast",
+          "url": "https://www.wwe.com/shows/wwenxt/2026-12-22/results"
+        },
+        {
+          "title": "Fightful NXT results, December 22",
+          "url": "https://www.fightful.com/wrestling/wwe-nxt-results-12-22-2026-kendal-grey-vs-thea-hail-grayson-waller-vs-mason-rook-more/"
+        }
+      ],
+      "promotions": [
+        "NXT"
+      ]
+    },
+    {
+      "id": "pc-week-2026-12-28-tna",
+      "date": "2026-12-28",
+      "kind": "TV review",
+      "title": "TNA | Sosa unwraps the finish",
+      "dek": "The holiday archive leaves one fresh package at ringside.",
+      "paragraphs": [
+        "TNA’s December 24 Christmas Special spent the evening visiting the archives, then gave Ricky Sosa the fresh result. In the Christmas Surprise twelve-person tag, Sosa pinned Eddie Edwards after a running uppercut, securing victory for The Home Town Man’s team. Partners had been revealed through presents; Edwards and Alisha landed on opposite sides.",
+        "My take: the random teams gave the comedy something useful to disturb. Familiar relationships became awkward assignments, while Sosa got to leave the holiday album with a current accomplishment. The old footage remained old footage, including the replayed International Championship change.",
+        "Christmas television opened the vault. Sosa made sure somebody still had to answer the door."
+      ],
+      "sources": [
+        {
+          "title": "TNA Christmas Special official results, December 24",
+          "url": "https://tnawrestling.com/news/tna-thursday-night-impact-on-amc-christmas-special-results-december-24-2026"
+        },
+        {
+          "title": "Solowrestling Christmas Special review, published December 25",
+          "url": "https://solowrestling.com/us/new/151362-tna-impact-december-24-2026-coverage-and-results"
+        }
+      ],
+      "promotions": [
+        "TNA"
+      ]
+    },
+    {
+      "id": "pc-week-2026-12-28-aaa",
+      "date": "2026-12-28",
+      "kind": "TV review",
+      "title": "AAA | The partnership drops the belt",
+      "dek": "La Catalina retains while Las Tóxicas lose their agreement.",
+      "paragraphs": [
+        "AAA’s December 26 Guerra de Titanes broadcast, taped December 19 in Guadalajara, gave La Catalina two challengers and one increasingly helpful argument. Flammer and La Hiedra fought over the Reina de Reinas belt. Flammer accidentally struck her partner; Catalina removed Flammer and pinned Hiedra after a top-rope splash to retain.",
+        "My take: the shared weapon made the partnership’s failure visible without a committee meeting. Hiedra attacked Flammer afterward, leaving the champion with her title and the challengers with a separate quarrel. Their cooperation had lasted exactly as long as the prospect of sharing credit.",
+        "The belt stayed with Catalina. The custody battle belonged to everybody else."
+      ],
+      "sources": [
+        {
+          "title": "WWE official AAA Reina de Reinas match highlights, December 26",
+          "url": "https://www.youtube.com/watch?v=me-Zlv88wKc"
+        },
+        {
+          "title": "WrestlingNews.co Guerra de Titanes week-two results",
+          "url": "https://wrestlingnews.co/aaa-news/aaa-results-december-26-2026-guadalajara/"
+        },
+        {
+          "title": "F4W/WON official lineup and December 19 taping date",
+          "url": "https://www.f4wonline.com/news/wwe/aaa-on-fox-december-26-2026-lineup/"
+        }
+      ],
+      "promotions": [
+        "AAA"
+      ]
+    },
+    {
+      "id": "pc-week-2026-12-28-njpw",
+      "date": "2026-12-28",
+      "kind": "Reported feature",
+      "title": "NJPW | Yano closes the tab",
+      "dek": "The television championship survives an unusually wet argument.",
+      "paragraphs": [
+        "At Road to Tokyo Dome on December 21, Toru Yano retained the NJPW World TV Championship against Yoshinobu Kanemaru at Korakuen Hall. Kanemaru’s alcohol spit eventually caught his own allies. Yano followed with a low blow and a roll-up, completing his first defense.",
+        "My take: a stolen-belt dispute found an appropriately undignified settlement. The challenger’s familiar shortcut became the champion’s opening, a little reversal with enough character to survive the holiday clutter. Elsewhere, the main event reached its thirty-minute limit, leaving Shota Umino and Yuya Uemura level with Yota Tsuji and Shingo Takagi.",
+        "The big match ran out of time. Yano made last call count."
+      ],
+      "sources": [
+        {
+          "title": "NJPW official Yano–Kanemaru report, December 21",
+          "url": "https://www.njpw1972.com/690564"
+        },
+        {
+          "title": "Fightful Road to Tokyo Dome results, December 21",
+          "url": "https://www.fightful.com/wrestling/njpw-road-to-tokyo-dome-results-12-21/"
+        }
+      ],
+      "promotions": [
+        "NJPW"
+      ]
+    },
     {
       "id": "pc-week-2026-12-21-wwe",
       "date": "2026-12-21",
