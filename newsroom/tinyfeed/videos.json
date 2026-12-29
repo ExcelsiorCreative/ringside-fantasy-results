@@ -1,8 +1,19 @@
 {
   "generator": "TheBigRoomXXL/tinyfeed v1.5.0",
-  "fetchedAt": "2026-12-29T00:40:18Z",
-  "failed": [],
+  "fetchedAt": "2026-12-29T07:44:05Z",
+  "failed": [
+    "WWE",
+    "TNA",
+    "NXT"
+  ],
   "items": [
+    {
+      "id": "lHy_DZF9aZo",
+      "title": "イッテンヨンまであと6日！棚橋弘至が選ぶ印象に残っているイッテンヨンの試合",
+      "published": "2026-12-29T03:00:03+00:00",
+      "promotion": "NJPW",
+      "views": null
+    },
     {
       "id": "-NvSzdKQWck",
       "title": "Full Raw highlights: Dec. 21, 2026",
@@ -29,7 +40,7 @@
       "title": "The Toni Storm Tapes Watch Soirée 📼💋",
       "published": "2026-12-28T16:00:10+00:00",
       "promotion": "AEW",
-      "views": 18124
+      "views": null
     },
     {
       "id": "xBoiZ1NxmiM",
@@ -64,14 +75,14 @@
       "title": "FULL MATCH: Queen Aminata vs Lena Kross - TBS Championship | AEW Worlds End 2026 Buy In",
       "published": "2026-12-28T13:00:01+00:00",
       "promotion": "AEW",
-      "views": 45736
+      "views": null
     },
     {
       "id": "yosjGkLLc9A",
       "title": "【煽りVTR】鷹木信悟 vs ジョン・モクスリー - スペシャルアンバウンドデスマッチ／2027.1.4 東京・東京ドーム #njwk21",
       "published": "2026-12-28T11:00:00+00:00",
       "promotion": "NJPW",
-      "views": 19437
+      "views": null
     },
     {
       "id": "xk7pHlVSIBk",
@@ -85,7 +96,7 @@
       "title": "イッテンヨンまであと7日！棚橋弘至が選ぶ印象に残っているイッテンヨンの試合",
       "published": "2026-12-28T03:00:22+00:00",
       "promotion": "NJPW",
-      "views": 14403
+      "views": null
     },
     {
       "id": "z5ZMu4teHa8",
@@ -99,7 +110,7 @@
       "title": "Most ELITE Moments of 2026 | AEW Top 10",
       "published": "2026-12-27T16:00:33+00:00",
       "promotion": "AEW",
-      "views": 61133
+      "views": null
     },
     {
       "id": "Tmib6El3Gik",
@@ -113,7 +124,7 @@
       "title": "FULL MATCH: Megan Bayne vs Thunder Rosa | AEW Worlds End 2026 Buy In",
       "published": "2026-12-27T13:00:18+00:00",
       "promotion": "AEW",
-      "views": 43474
+      "views": null
     },
     {
       "id": "E3lrPZyUUu0",
@@ -127,14 +138,14 @@
       "title": "【生配信】12月の闘魂ショッピングは上村優也が登場！※特典の受付は終了しました",
       "published": "2026-12-27T11:32:29+00:00",
       "promotion": "NJPW",
-      "views": 36604
+      "views": null
     },
     {
       "id": "KwsWdYPzd90",
       "title": "【貴重映像】ドラゴン20年ぶりの道場訪問！ 上村優也がレジェンド・藤波辰爾からドラゴンスクリューを伝授される／2027.1.4 東京・東京ドーム #njwk21",
       "published": "2026-12-27T06:00:37+00:00",
       "promotion": "NJPW",
-      "views": 28471
+      "views": null
     },
     {
       "id": "4G2iRlveOOQ",
@@ -148,42 +159,42 @@
       "title": "Death Riders get LAID OUT by Shane Taylor Promotions! | AEW Collision: Holiday Bash 2026",
       "published": "2026-12-27T03:50:24+00:00",
       "promotion": "AEW",
-      "views": 74744
+      "views": null
     },
     {
       "id": "3gRSgqeR_Ok",
       "title": "Jon Moxley, Claudio Castagnoli & Wheeler Yuta vs The Cut | AEW Collision: Holiday Bash 2026",
       "published": "2026-12-27T03:45:09+00:00",
       "promotion": "AEW",
-      "views": 126886
+      "views": null
     },
     {
       "id": "YgXKoKoWBTk",
       "title": "Jon Moxley, Claudio Castagnoli & Wheeler Yuta vs The Cut | AEW Collision: Holiday Bash 2026",
       "published": "2026-12-27T03:45:00+00:00",
       "promotion": "AEW",
-      "views": 34244
+      "views": null
     },
     {
       "id": "i_OUOpSy1kk",
       "title": "Divine Dominion vs Queen Aminata & Thunder Rosa | AEW Collision: Holiday Bash 2026",
       "published": "2026-12-27T03:40:23+00:00",
       "promotion": "AEW",
-      "views": 41331
+      "views": null
     },
     {
       "id": "zIXfI5LxzZg",
       "title": "Divine Dominion vs Queen Aminata & Thunder Rosa | AEW Collision: Holiday Bash 2026",
       "published": "2026-12-27T03:40:19+00:00",
       "promotion": "AEW",
-      "views": 30810
+      "views": null
     },
     {
       "id": "KknJ2vwxLJI",
       "title": "イッテンヨンまであと8日！棚橋弘至が選ぶ印象に残っているイッテンヨンの試合",
       "published": "2026-12-27T03:00:23+00:00",
       "promotion": "NJPW",
-      "views": 10578
+      "views": null
     },
     {
       "id": "z7d7JVtVdoM",
@@ -204,21 +215,21 @@
       "title": "【17分でわかる】新日本プロレス 2026年下半期ハイライト／9.9後楽園〜12.21後楽園",
       "published": "2026-12-26T11:00:32+00:00",
       "promotion": "NJPW",
-      "views": 110542
+      "views": null
     },
     {
       "id": "ttgFlWEJlq0",
       "title": "【煽りVTR】辻陽太 vs ケニー・オメガ - IWGPヘビー級選手権試合／2027.1.4 東京・東京ドーム #njwk21",
       "published": "2026-12-26T09:00:36+00:00",
       "promotion": "NJPW",
-      "views": 38478
+      "views": null
     },
     {
       "id": "qAh8v15hZos",
       "title": "【煽りVTR】YOH vs SHO - IWGPジュニアヘビー級選手権試合／2027.1.4 東京・東京ドーム #njwk21",
       "published": "2026-12-26T09:00:20+00:00",
       "promotion": "NJPW",
-      "views": 110494
+      "views": null
     },
     {
       "id": "liriNq6FrEw",
@@ -232,7 +243,7 @@
       "title": "イッテンヨンまであと9日！棚橋弘至が選ぶ印象に残っているイッテンヨンの試合",
       "published": "2026-12-26T03:00:21+00:00",
       "promotion": "NJPW",
-      "views": 11997
+      "views": null
     },
     {
       "id": "6IrWvG3AjKY",
@@ -253,21 +264,21 @@
       "title": "【新日カードランブルpresents！月刊69#35】精なる夜にドットナイン🎄 AEWとの対抗戦全勝でイク…監督＆タイチの㊙️対策に元井美貴も唖然＆衝撃💦 まさかの監督も退団危機か…⁉️",
       "published": "2026-12-25T09:00:07+00:00",
       "promotion": "NJPW",
-      "views": 70052
+      "views": null
     },
     {
       "id": "z2qfYVfo_Wg",
       "title": "【音声のみ】外道選手のPodcast『Junk Yard Radio』第47回「外道、1泊5日のドイツ遠征に行く。」完結編",
       "published": "2026-12-25T08:00:08+00:00",
       "promotion": "NJPW",
-      "views": 4685
+      "views": null
     },
     {
       "id": "yep7IJ59OMI",
       "title": "【チケット発売中！】2027年1月4日東京ドーム『闘魂55年 WRESTLE KINGDOM 21 in 東京ドーム』",
       "published": "2026-12-25T05:00:31+00:00",
       "promotion": "NJPW",
-      "views": 118817
+      "views": null
     },
     {
       "id": "gPCxwz8WajI",
@@ -288,7 +299,7 @@
       "title": "イッテンヨンまであと10日！棚橋弘至が選ぶ印象に残っているイッテンヨンの試合",
       "published": "2026-12-25T03:00:17+00:00",
       "promotion": "NJPW",
-      "views": 10826
+      "views": null
     },
     {
       "id": "TA1ICeK0TFE",
@@ -296,13 +307,6 @@
       "published": "2026-12-24T15:00:13+00:00",
       "promotion": "NXT",
       "views": 25062
-    },
-    {
-      "id": "QaS7BywrH2k",
-      "title": "【ヒストリー】SHO・YOHの14年  - 切っても切れない愛と宿命 - IWGPジュニアヘビー級選手権試合／2027.1.4 東京・東京ドーム #njwk21",
-      "published": "2026-12-24T11:00:37+00:00",
-      "promotion": "NJPW",
-      "views": 333076
     },
     {
       "id": "LyuRAWikXVk",
@@ -365,7 +369,7 @@
       "title": "¿Electro Shock confirma su retiro? - AAA Sin Límite - Lucha Libre AAA",
       "published": "2014-11-01T18:28:58+00:00",
       "promotion": "AAA",
-      "views": 3030
+      "views": 3032
     },
     {
       "id": "jNKMTiONmMA",
