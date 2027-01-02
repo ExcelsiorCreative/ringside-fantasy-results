@@ -1,14 +1,123 @@
 {
   "generator": "TheBigRoomXXL/tinyfeed v1.5.0",
-  "fetchedAt": "2027-01-01T22:07:04Z",
-  "failed": [],
+  "fetchedAt": "2027-01-02T02:39:51Z",
+  "failed": [
+    "WWE",
+    "NXT",
+    "AAA"
+  ],
   "items": [
+    {
+      "id": "WMYyphUl93k",
+      "title": "AND NEW! Megan Bayne becomes TBS Champion! | AEW Dynamite New Year's Smash",
+      "published": "2027-01-02T01:10:40+00:00",
+      "promotion": "AEW",
+      "views": 4197
+    },
+    {
+      "id": "grvaTdPX7vM",
+      "title": "AND NEW! Megan Bayne becomes TBS Champion! | AEW Dynamite New Year's Smash",
+      "published": "2027-01-02T01:10:07+00:00",
+      "promotion": "AEW",
+      "views": 2386
+    },
+    {
+      "id": "A86cdVy7tWI",
+      "title": "Jericho gets invited to join Shane Taylor Promotions | AEW Dynamite New Year's Smash",
+      "published": "2027-01-02T01:05:26+00:00",
+      "promotion": "AEW",
+      "views": 5080
+    },
+    {
+      "id": "ChAOZXT6QhQ",
+      "title": "Marina Shafir wants Mercedes Moné inside a STEEL CAGE! | AEW Dynamite New Year's Smash",
+      "published": "2027-01-02T01:00:37+00:00",
+      "promotion": "AEW",
+      "views": 7899
+    },
+    {
+      "id": "kSJUMACtQds",
+      "title": "The Death Riders & Conglomeration vs The Cut & STP | AEW Dynamite New Year's Smash",
+      "published": "2027-01-02T00:55:32+00:00",
+      "promotion": "AEW",
+      "views": 4978
+    },
+    {
+      "id": "HozO3MZ5mv4",
+      "title": "The Death Riders & Conglomeration vs The Cut & STP | AEW Dynamite New Year's Smash",
+      "published": "2027-01-02T00:55:23+00:00",
+      "promotion": "AEW",
+      "views": 3104
+    },
+    {
+      "id": "6NAg2NukhOU",
+      "title": "Ilja Dragunov & Brody King clash over AEW National Championship! | AEW Dynamite New Year's Smash",
+      "published": "2027-01-02T00:50:09+00:00",
+      "promotion": "AEW",
+      "views": 2731
+    },
+    {
+      "id": "ZH1yOS4YAZo",
+      "title": "Ilja Dragunov & Brody King clash over AEW National Championship! | AEW Dynamite New Year's Smash",
+      "published": "2027-01-02T00:50:08+00:00",
+      "promotion": "AEW",
+      "views": 3931
+    },
+    {
+      "id": "Lee4ZDuwumM",
+      "title": "The New Level offers The Jet a birthday present! | AEW Dynamite New Year's Smash",
+      "published": "2027-01-02T00:45:26+00:00",
+      "promotion": "AEW",
+      "views": 4985
+    },
+    {
+      "id": "IAFE8lZYYng",
+      "title": "Mustafa Ali lays down the CHALLENGE! | AEW Dynamite New Year's Smash",
+      "published": "2027-01-02T00:40:13+00:00",
+      "promotion": "AEW",
+      "views": 4370
+    },
+    {
+      "id": "QiRwyDM9kQ8",
+      "title": "Darby Allin & Steven Borden agree to go down separate paths in 2027 | AEW Dynamite New Year's Smash",
+      "published": "2027-01-02T00:35:37+00:00",
+      "promotion": "AEW",
+      "views": 6548
+    },
+    {
+      "id": "Q4Lim6IPtLg",
+      "title": "Andrade El Ídolo ruins MJF's night ... TWICE! | AEW Dynamite New Year's Smash",
+      "published": "2027-01-02T00:30:20+00:00",
+      "promotion": "AEW",
+      "views": 12988
+    },
+    {
+      "id": "B4nhKVp7KWc",
+      "title": "MJF vs Konosuke Takeshita - AEW World Championship | AEW Dynamite New Year's Smash",
+      "published": "2027-01-02T00:25:22+00:00",
+      "promotion": "AEW",
+      "views": 5894
+    },
+    {
+      "id": "suqxcl-jWv4",
+      "title": "MJF vs Konosuke Takeshita - AEW World Championship | AEW Dynamite New Year's Smash",
+      "published": "2027-01-02T00:25:20+00:00",
+      "promotion": "AEW",
+      "views": 10232
+    },
+    {
+      "id": "A8o2XYp5ftk",
+      "title": "HUGE NEWS! Mercedes Moné has signed a brand-new AEW contract! | AEW Dynamite New Year's Smash",
+      "published": "2027-01-02T00:20:16+00:00",
+      "promotion": "AEW",
+      "views": 11508
+    },
     {
       "id": "_uzuIrILyUA",
       "title": "LAST MAN STANDING STEEL CAGE: Leon Slater vs. Cedric Alexander (FULL MATCH) | TNA Lockdown 2026",
       "published": "2027-01-01T18:00:37+00:00",
       "promotion": "TNA",
-      "views": 4678
+      "views": 11152
     },
     {
       "id": "RiWDz8XmKHw",
@@ -22,7 +131,7 @@
       "title": "Top 10 Matches of 2026",
       "published": "2027-01-01T15:00:25+00:00",
       "promotion": "TNA",
-      "views": 6316
+      "views": 9559
     },
     {
       "id": "M3OEcsdolSs",
@@ -30,13 +139,6 @@
       "published": "2027-01-01T14:00:39+00:00",
       "promotion": "WWE",
       "views": 188110
-    },
-    {
-      "id": "Z-QZjXJRT5Y",
-      "title": "FULL MATCH: Orange Cassidy vs Hangman Adam Page | AEW Fight for the Fallen 2025",
-      "published": "2027-01-01T13:00:23+00:00",
-      "promotion": "AEW",
-      "views": 19822
     },
     {
       "id": "rTO77JopyOQ",
@@ -57,42 +159,35 @@
       "title": "【インタビュー】ウルフアロン＆ボルチン・オレッグ「俺たちが闘ったらどうなるのか？ 凄すぎるから超えたい相手」- ／2027.1.4 東京ドーム #njpw #njwk21",
       "published": "2027-01-01T11:00:33+00:00",
       "promotion": "NJPW",
-      "views": 16731
+      "views": 20980
     },
     {
       "id": "HxSQMhH8O5Q",
       "title": "【煽りVTR】ウルフアロン vs ボルチン・オレッグ - NEVER無差別級＆STRONG無差別級ダブル選手権試合／2027.1.4 東京・東京ドーム #njwk21",
       "published": "2027-01-01T11:00:16+00:00",
       "promotion": "NJPW",
-      "views": 18249
+      "views": 20942
     },
     {
       "id": "EmVcVOiVn9g",
       "title": "LADDER MATCH: The Hardys vs. The Righteous vs. The System vs. The Great Hands | Slammiversary 2026",
       "published": "2027-01-01T04:00:10+00:00",
       "promotion": "TNA",
-      "views": 51144
+      "views": 54893
     },
     {
       "id": "GJXzzTOhH7g",
       "title": "STEEL CAGE: Elayna Black vs. Xia Brookside (FULL MATCH) | TNA Lockdown 2026",
       "published": "2027-01-01T03:30:09+00:00",
       "promotion": "TNA",
-      "views": 67657
+      "views": 74408
     },
     {
       "id": "calEDCawY5E",
       "title": "イッテンヨンまであと3日！大岩陵平が選ぶ印象に残っているイッテンヨンの試合",
       "published": "2027-01-01T03:00:18+00:00",
       "promotion": "NJPW",
-      "views": 10282
-    },
-    {
-      "id": "Yhf_-7g_wvM",
-      "title": "AEW Halftime Havoc at The Onion Holiday Bowl",
-      "published": "2027-01-01T02:00:11+00:00",
-      "promotion": "AEW",
-      "views": 259075
+      "views": 10663
     },
     {
       "id": "fH36jL5bM0g",
@@ -127,7 +222,7 @@
       "title": "AND NEW! EVERY Title Change in 2026",
       "published": "2026-12-31T19:00:26+00:00",
       "promotion": "TNA",
-      "views": 45761
+      "views": 53548
     },
     {
       "id": "tzt_ZY6r1xw",
@@ -137,18 +232,11 @@
       "views": 111288
     },
     {
-      "id": "hZ7PtGP4nC4",
-      "title": "AEW New Year's Smash Watchparty! 🎉🥂",
-      "published": "2026-12-31T16:00:08+00:00",
-      "promotion": "AEW",
-      "views": 109697
-    },
-    {
       "id": "4AwURH57yds",
       "title": "新日本プロレス入場曲メドレー  NJPW Entrance Theme Medley ／ 2027.1.4 東京・東京ドーム #njwk21 #njpw #作業用bgm",
       "published": "2026-12-31T15:14:11+00:00",
       "promotion": "NJPW",
-      "views": 52155
+      "views": 54044
     },
     {
       "id": "GEP2fIi27_M",
@@ -169,7 +257,7 @@
       "title": "2013 TNA iMPACT Marathon!",
       "published": "2026-12-31T13:50:52+00:00",
       "promotion": "TNA",
-      "views": 38200
+      "views": 38557
     },
     {
       "id": "4Wejru8aflk",
@@ -179,32 +267,25 @@
       "views": 256744
     },
     {
-      "id": "RAbRdbe2fgE",
-      "title": "FULL MATCH: Rated FTR vs The Death Riders | AEW Fight for the Fallen 2025",
-      "published": "2026-12-31T12:00:28+00:00",
-      "promotion": "AEW",
-      "views": 74704
-    },
-    {
       "id": "hLRr12JaHfw",
       "title": "【煽りVTR】上村優也 vs ゲイブ・キッド - IWGP GLOBALヘビー級選手権試合／2027.1.4 東京・東京ドーム #njwk21",
       "published": "2026-12-31T11:00:39+00:00",
       "promotion": "NJPW",
-      "views": 24450
+      "views": 25105
     },
     {
       "id": "c7-Ngu3L5Yg",
       "title": "【煽りVTR】HENARE vs カラム・ニューマン - スペシャルシングルマッチ／2027.1.4 東京・東京ドーム #njwk21",
       "published": "2026-12-31T11:00:15+00:00",
       "promotion": "NJPW",
-      "views": 38128
+      "views": 38851
     },
     {
       "id": "5xAzchIgNs0",
       "title": "イッテンヨンまであと4日！ウルフアロンが選ぶ印象に残っているイッテンヨンの試合",
       "published": "2026-12-31T03:00:06+00:00",
       "promotion": "NJPW",
-      "views": 10901
+      "views": 10974
     },
     {
       "id": "2tP5t6ypCHo",
@@ -212,13 +293,6 @@
       "published": "2026-12-30T20:00:25+00:00",
       "promotion": "WWE",
       "views": 119734
-    },
-    {
-      "id": "v1l45zuXjO4",
-      "title": "FULL MATCH: FIRST TIME EVER! Kazuchika Okada vs Shelton Benjamin | AEW Dynamite, 12/25/24",
-      "published": "2026-12-30T19:00:18+00:00",
-      "promotion": "AEW",
-      "views": 97826
     },
     {
       "id": "toC4ockjD6s",
@@ -232,42 +306,35 @@
       "title": "【煽りVTR】ザック・セイバーJr. vs エチセロ - CMLL世界ヘビー級選手権試合／2027.1.4 東京・東京ドーム #njwk21",
       "published": "2026-12-30T11:00:16+00:00",
       "promotion": "NJPW",
-      "views": 19267
+      "views": 19307
     },
     {
       "id": "vFs6evpYkno",
       "title": "【煽りVTR】大岩陵平 vs MJF - スペシャルシングルマッチ／2027.1.4 東京・東京ドーム #njwk21",
       "published": "2026-12-30T11:00:07+00:00",
       "promotion": "NJPW",
-      "views": 28189
+      "views": 28334
     },
     {
       "id": "x8xGjvqwRtY",
       "title": "イッテンヨンまであと5日！棚橋弘至が選ぶ印象に残っているイッテンヨンの試合",
       "published": "2026-12-30T03:00:06+00:00",
       "promotion": "NJPW",
-      "views": 11115
-    },
-    {
-      "id": "ES-2B4y-qfU",
-      "title": "Queen Aminata | Close Up with Renee Paquette",
-      "published": "2026-12-29T23:00:08+00:00",
-      "promotion": "AEW",
-      "views": 40874
+      "views": 11181
     },
     {
       "id": "hB742qZpd1M",
       "title": "TNA Final Resolution 2007 (FULL EVENT) | Angle vs. Joe, Sting vs. Christian vs. Abyss",
       "published": "2026-12-29T22:37:28+00:00",
       "promotion": "TNA",
-      "views": 25981
+      "views": 26650
     },
     {
       "id": "wsJRQtLGKmI",
       "title": "Fire 'N Flava vs. Sofia Sivan and Pinky Montoya | TNA Xplosion December 25, 2026",
       "published": "2026-12-29T17:00:38+00:00",
       "promotion": "TNA",
-      "views": 29617
+      "views": 29850
     },
     {
       "id": "xQ7zX0YuGw8",
@@ -281,42 +348,42 @@
       "title": "【NJPW Full Match】Yuto-Ice＆OSKAR（Knock Out Brothers） vs ザック・セイバーJr.＆大岩陵平（TMDK）／2026.1.5 東京・大田区総合体育館",
       "published": "2026-12-29T11:00:39+00:00",
       "promotion": "NJPW",
-      "views": 60164
+      "views": 60664
     },
     {
       "id": "Wp7OAj7QOTM",
       "title": "【煽りVTR】Yuto-Ice＆OSKAR vs ウルフアロン＆ボルチン・オレッグ - IWGPタッグ選手権試合／2027.1.5 東京・EBARA WAVE アリーナおおた（大田区総合体育館）",
       "published": "2026-12-29T09:00:34+00:00",
       "promotion": "NJPW",
-      "views": 52006
+      "views": 52064
     },
     {
       "id": "4rpzGXlCDrk",
       "title": "【煽りVTR】ミスティコ＆マスカラ・ドラダ vs 石森太二＆ロビー・エックス vs ロビー・イーグルス＆藤田晃生 - 第84代IWGPジュニアタッグ王座決定3WAYマッチ／2027.1.4 東京ドーム",
       "published": "2026-12-29T09:00:19+00:00",
       "promotion": "NJPW",
-      "views": 21599
+      "views": 21682
     },
     {
       "id": "lHy_DZF9aZo",
       "title": "イッテンヨンまであと6日！棚橋弘至が選ぶ印象に残っているイッテンヨンの試合",
       "published": "2026-12-29T03:00:03+00:00",
       "promotion": "NJPW",
-      "views": 11378
+      "views": 11387
     },
     {
       "id": "dAP5Z68P7J8",
       "title": "MONSTER'S BALL: Abyss vs. Bully Ray (FULL MATCH) | TNA Genesis 2012",
       "published": "2026-12-28T19:00:14+00:00",
       "promotion": "TNA",
-      "views": 153752
+      "views": 155091
     },
     {
       "id": "xBoiZ1NxmiM",
       "title": "The Hardys vs. The System: TNA World Tag Team Titles (FULL MATCH) | TNA Rebellion 2026",
       "published": "2026-12-28T15:00:29+00:00",
       "promotion": "TNA",
-      "views": 19258
+      "views": 19331
     },
     {
       "id": "hoLz-23bmxo",
@@ -330,14 +397,14 @@
       "title": "2012 TNA iMPACT Marathon!",
       "published": "2026-12-28T05:39:25+00:00",
       "promotion": "TNA",
-      "views": 35000
+      "views": 35150
     },
     {
       "id": "Tmib6El3Gik",
       "title": "The Destroyer: 3+ Hours of Bobby Lashley CLASSICS",
       "published": "2026-12-27T15:21:29+00:00",
       "promotion": "TNA",
-      "views": 92598
+      "views": 93159
     },
     {
       "id": "E3lrPZyUUu0",
@@ -351,14 +418,14 @@
       "title": "2011 TNA iMPACT Marathon!",
       "published": "2026-12-27T05:46:56+00:00",
       "promotion": "TNA",
-      "views": 38188
+      "views": 38234
     },
     {
       "id": "z7d7JVtVdoM",
       "title": "DemonXBunny vs. The Elegance Brand: Knockouts World Tag Team Titles | TNA Slammiversary 2026",
       "published": "2026-12-26T15:04:02+00:00",
       "promotion": "TNA",
-      "views": 59127
+      "views": 59725
     },
     {
       "id": "KKgdlnIUzwI",
@@ -372,7 +439,7 @@
       "title": "The INFAMOUS 2007 TNA iMPACT! Christmas Special ALL DAY!",
       "published": "2026-12-26T05:37:33+00:00",
       "promotion": "TNA",
-      "views": 58742
+      "views": 58748
     },
     {
       "id": "27g8KGOADTA",
